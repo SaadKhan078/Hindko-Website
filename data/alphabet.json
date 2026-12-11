@@ -1,0 +1,290 @@
+[
+ {
+  "letter": "آ",
+  "name": "waḍḍi alif",
+  "ipa": "/ə/",
+  "group": "vowel"
+ },
+ {
+  "letter": "ا",
+  "name": "alif",
+  "ipa": "/a/",
+  "group": "vowel"
+ },
+ {
+  "letter": "و",
+  "name": "wāw",
+  "ipa": "/ʋ/",
+  "group": "vowel"
+ },
+ {
+  "letter": "ؤ",
+  "name": "waw-e-hamza",
+  "ipa": "/ʔu/",
+  "group": "vowel"
+ },
+ {
+  "letter": "ی",
+  "name": "coṭī ye",
+  "ipa": "/j/, /i/",
+  "group": "vowel"
+ },
+ {
+  "letter": "ئ",
+  "name": "hamza-e-yeh",
+  "ipa": "/æː/",
+  "group": "vowel"
+ },
+ {
+  "letter": "ے",
+  "name": "waḍḍi ye",
+  "ipa": "/e/, /ɛ/",
+  "group": "vowel"
+ },
+ {
+  "letter": "ب",
+  "name": "be",
+  "ipa": "/b/",
+  "group": "consonant"
+ },
+ {
+  "letter": "پ",
+  "name": "pe",
+  "ipa": "/p/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ت",
+  "name": "te",
+  "ipa": "/t/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ٹ",
+  "name": "ṭe",
+  "ipa": "/ʈ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ث",
+  "name": "se",
+  "ipa": "/s/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ج",
+  "name": "jīm",
+  "ipa": "/d͡ʒ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "چ",
+  "name": "če",
+  "ipa": "/t͡ʃ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ح",
+  "name": "he",
+  "ipa": "/h/",
+  "group": "consonant"
+ },
+ {
+  "letter": "خ",
+  "name": "xe",
+  "ipa": "/x/",
+  "group": "consonant"
+ },
+ {
+  "letter": "د",
+  "name": "dāl",
+  "ipa": "/d/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ڈ",
+  "name": "ḍāl",
+  "ipa": "/ɖ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ذ",
+  "name": "zāl",
+  "ipa": "/z/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ر",
+  "name": "re",
+  "ipa": "/r/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ڑ",
+  "name": "ṛe",
+  "ipa": "/ɽ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ز",
+  "name": "ze",
+  "ipa": "/z/",
+  "group": "consonant"
+ },
+ {
+  "letter": "س",
+  "name": "sīn",
+  "ipa": "/s/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ش",
+  "name": "šīn",
+  "ipa": "/ʃ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ص",
+  "name": "svād",
+  "ipa": "/s/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ض",
+  "name": "zvād",
+  "ipa": "/z/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ط",
+  "name": "to'e",
+  "ipa": "/t/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ظ",
+  "name": "zo'e",
+  "ipa": "/z/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ع",
+  "name": "‘ain",
+  "ipa": "varies by position",
+  "group": "consonant"
+ },
+ {
+  "letter": "غ",
+  "name": "ǧain",
+  "ipa": "/ɣ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ف",
+  "name": "fe",
+  "ipa": "/f/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ق",
+  "name": "qāf",
+  "ipa": "/q/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ک",
+  "name": "kāf",
+  "ipa": "/k/",
+  "group": "consonant"
+ },
+ {
+  "letter": "گ",
+  "name": "gāf",
+  "ipa": "/g/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ل",
+  "name": "lām",
+  "ipa": "/l/",
+  "group": "consonant"
+ },
+ {
+  "letter": "م",
+  "name": "mīm",
+  "ipa": "/m/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ن",
+  "name": "nūn",
+  "ipa": "/n/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ں",
+  "name": "ñun",
+  "ipa": "/ɲ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ہ",
+  "name": "coṭī he",
+  "ipa": "/ɦ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ھ",
+  "name": "do cašmī he",
+  "ipa": "aspiration /◌ʰ/, /◌ʱ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ء",
+  "name": "hamza",
+  "ipa": "/ʔ/",
+  "group": "consonant"
+ },
+ {
+  "letter": "ڇ",
+  "name": "ʄe",
+  "ipa": "/ʄ/",
+  "group": "extended"
+ },
+ {
+  "letter": "ݬ",
+  "name": "ce",
+  "ipa": "/ɕ/",
+  "group": "extended"
+ },
+ {
+  "letter": "ڨ",
+  "name": "vāf",
+  "ipa": "/v/",
+  "group": "extended"
+ },
+ {
+  "letter": "ݨ",
+  "name": "ṇūn",
+  "ipa": "/ɳ/",
+  "group": "extended"
+ },
+ {
+  "letter": "ݩ",
+  "name": "ñun",
+  "ipa": "/ɲ/",
+  "group": "extended"
+ },
+ {
+  "letter": "ݩگ",
+  "name": "ngun",
+  "ipa": "/ŋ/",
+  "group": "extended"
+ },
+ {
+  "letter": "ٷ",
+  "name": "waw-e-humza-e-dumma",
+  "ipa": "/ʊ/",
+  "group": "extended"
+ }
+]

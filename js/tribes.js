@@ -1,0 +1,6 @@
+(async()=>{const d=await loadJSON("communities.json"),box=$("#tgrid");if(!d){box.innerHTML=LOADERR;return}
+const lab={documented:"Documented",claimed:"Said or claimed",debated:"Debated"},cls={documented:"tg-doc",claimed:"tg-claim",debated:"tg-debate"};
+const groups=["All",...new Set(d.map(x=>x.group))];let f="All";
+$("#tfilter").innerHTML=groups.map(g=>`<button class="tab${g==="All"?" on":""}" data-g="${esc(g)}">${esc(g)}</button>`).join("");
+function render(){box.innerHTML=d.filter(x=>f==="All"||x.group===f).map(x=>`<article class="card"><span class="chip">${esc(x.group)}</span> <span class="tg ${cls[x.status]}">${lab[x.status]}</span><h3 style="margin-top:.5rem">${esc(x.name)}</h3><p>${esc(x.text)}</p><p class="caveat"><strong>Remember:</strong> ${esc(x.caveat)}</p><p class="src">Source: ${esc(x.source)}</p></article>`).join("")}
+$("#tfilter").onclick=e=>{if(e.target.dataset.g){f=e.target.dataset.g;$$("#tfilter .tab").forEach(b=>b.classList.toggle("on",b===e.target));render()}};render()})();

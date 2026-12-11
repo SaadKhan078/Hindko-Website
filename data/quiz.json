@@ -1,0 +1,114 @@
+{
+ "questions": [
+  {
+   "question": "What does the name “Hindko” mean?",
+   "options": [
+    "The Indian language",
+    "Language of the mountains",
+    "Language of the river",
+    "The old tongue"
+   ],
+   "answer": 0,
+   "explain": "It means “the Indian language” or “language of Hind”, in contrast to Pashto."
+  },
+  {
+   "question": "Which script is Hindko generally written in?",
+   "options": [
+    "Gurmukhi",
+    "Latin only",
+    "Devanagari",
+    "Perso-Arabic (Shahmukhi)"
+   ],
+   "answer": 3,
+   "explain": "It uses a variety of the Punjabi alphabet in Perso-Arabic script."
+  },
+  {
+   "question": "In which direction is Hindko written?",
+   "options": [
+    "Left to right",
+    "Top to bottom",
+    "Both ways equally",
+    "Right to left"
+   ],
+   "answer": 3,
+   "explain": "Perso-Arabic scripts run right to left."
+  },
+  {
+   "question": "Which neighbouring language is Hindko traditionally contrasted with in its name?",
+   "options": [
+    "Tamil",
+    "Pashto",
+    "Sindhi",
+    "Bengali"
+   ],
+   "answer": 1,
+   "explain": "Pashto is an Iranic language spoken by the Pashtun people."
+  },
+  {
+   "question": "Which dialect is promoted as a standardised literary form?",
+   "options": [
+    "Kaghani",
+    "Peshawari",
+    "Parmi",
+    "Tanoli"
+   ],
+   "answer": 1,
+   "explain": "Peshawari, the urban variety of Peshawar, is promoted as a literary standard."
+  },
+  {
+   "question": "Ethnologue's Northern Hindko (hno) covers the dialects of which region?",
+   "options": [
+    "Karachi",
+    "Attock",
+    "Hazara",
+    "Kohat"
+   ],
+   "answer": 2,
+   "explain": "Northern Hindko covers Hazara dialects; the rest is Southern Hindko (hnd)."
+  },
+  {
+   "question": "What does the Kohati word “hik” mean?",
+   "options": [
+    "three",
+    "one",
+    "two",
+    "ten"
+   ],
+   "answer": 1,
+   "explain": "Kohati /hɪk/ means ‘one’."
+  },
+  {
+   "question": "Hindko, like other Lahnda varieties, derives from which language?",
+   "options": [
+    "Old Persian",
+    "Pali",
+    "Shauraseni Prakrit",
+    "Old Pashto"
+   ],
+   "answer": 2,
+   "explain": "Lahnda varieties derive from Shauraseni Prakrit."
+  },
+  {
+   "question": "How many long vowels does Hindko have, according to Wikipedia's description?",
+   "options": [
+    "Six",
+    "Three",
+    "Nine",
+    "Two"
+   ],
+   "answer": 0,
+   "explain": "It has three short and six long vowels."
+  },
+  {
+   "question": "Which organisation, launched in Peshawar in 1993, published a Hindko dictionary in 2003?",
+   "options": [
+    "Ethnologue",
+    "Omniglot",
+    "Gandhara Hindko Board",
+    "Khowar Academy"
+   ],
+   "answer": 2,
+   "explain": "It published Sultan Sakoon's dictionary in 2003."
+  }
+ ]
+}

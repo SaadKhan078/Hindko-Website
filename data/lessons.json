@@ -1,0 +1,98 @@
+[
+ {
+  "id": 1,
+  "title": "What is Hindko?",
+  "minutes": 4,
+  "summary": "Name, family and place in the Indo-Aryan languages.",
+  "body": [
+   "Hindko is a cover term for a diverse group of Lahnda dialects. They are spoken mainly in Khyber Pakhtunkhwa and northwestern Punjab, Pakistan.",
+   "The name means “the Indian language” or “language of Hind”, and was used in contrast to Pashto, which belongs to the Iranic family. Hindko is derived from Shauraseni Prakrit, like other Lahnda varieties."
+  ],
+  "points": [
+   "Hindko is a separate language from Hindi, with its own name, history and dialects.",
+   "Speakers are called Hindki, Hindkun or Hindkowan.",
+   "It is partly mutually intelligible with Punjabi and Saraiki."
+  ],
+  "sources": "<a href=\"https://en.wikipedia.org/wiki/Hindko\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hindko</a>"
+ },
+ {
+  "id": 2,
+  "title": "Dialects and regions",
+  "minutes": 5,
+  "summary": "Northern and Southern Hindko and where each is heard.",
+  "body": [
+   "Ethnologue divides Hindko into Northern Hindko (hno) for the Hazara dialects and Southern Hindko (hnd) for the rest.",
+   "Peshawari, Kohati, Chacchi, Ghebi and Awankari belong to the southern group. Kaghani and Tanoli are northern. In the Neelum Valley of Azad Kashmir the language is called Parmi."
+  ],
+  "points": [
+   "Hazara Hindko has a literary tradition based on Abbottabad.",
+   "Peshawari is promoted as a standardised literary language.",
+   "Southern dialects are understood more widely than northern ones, according to Rensch's testing."
+  ],
+  "sources": "<a href=\"https://en.wikipedia.org/wiki/Hindko\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hindko</a>"
+ },
+ {
+  "id": 3,
+  "title": "The sounds of Hindko",
+  "minutes": 6,
+  "summary": "Vowel length, aspirated stops, retroflex sounds and tone.",
+  "body": [
+   "Hindko has three short vowels /ɪ ʊ ə/ and six long vowels /iː eː æː ɑː oː uː/. Length matters: long vowels are about twice as long as short ones.",
+   "Most varieties contrast voiced, voiceless and aspirated stops, and have retroflex sounds /ʈ ɖ ɽ/. Hindko also has nasal vowels and a system of pitch accent, often called tone.",
+   "Example: in Hazara Hindko the word for horse is /kòːɽaː/, with a low rising tone, from older /ɡʱoːɽaː/."
+  ],
+  "points": [
+   "Vowel length changes meaning, for example Awankari /mɪl/ ‘meet’ versus /mil/ ‘mile’.",
+   "Tone developed from the loss of voiced aspirates in many dialects.",
+   "Details differ by dialect."
+  ],
+  "sources": "<a href=\"https://en.wikipedia.org/wiki/Hindko\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hindko</a>, <a href=\"https://en.wikipedia.org/wiki/Awankari_dialect\" target=\"_blank\" rel=\"noopener\">Wikipedia: Awankari dialect</a>"
+ },
+ {
+  "id": 4,
+  "title": "Reading the script",
+  "minutes": 5,
+  "summary": "Direction, joining and the extended letters.",
+  "body": [
+   "Hindko is written in Perso-Arabic script, right to left. It uses a variety of the Punjabi alphabet.",
+   "Beyond the common Urdu letters it uses extra letters such as ڇ, ݬ, ڨ, ݨ and ݩ for sounds like /ʄ ɕ v ɳ ɲ/. The Alphabet page lists each letter with its name and IPA value."
+  ],
+  "points": [
+   "Letters join, and their shape depends on position.",
+   "The retroflex letters ٹ ڈ ڑ mark sounds also found in Urdu and Punjabi.",
+   "There is no single official standard, so spelling can differ between authors."
+  ],
+  "sources": "<a href=\"https://en.wikipedia.org/wiki/Hindko\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hindko</a>"
+ },
+ {
+  "id": 5,
+  "title": "First words",
+  "minutes": 5,
+  "summary": "Sourced words from several dialects.",
+  "body": [
+   "These words come from scholarly descriptions cited on Wikipedia. Different dialects can differ, so each word is tagged with the dialect it was recorded in.",
+   "Try them in the dictionary: <em>hik</em> (one, Kohati), <em>trae</em> (three, Kohati), <em>chor</em> (thief, Tanoli), <em>shākh</em> (branch, Tanoli), <em>māl</em> (cattle, Awankari), <em>kall</em> (yesterday, Tanoli)."
+  ],
+  "points": [
+   "Kohati keeps the word-initial cluster in <em>trae</em> ‘three’.",
+   "Awankari separates <em>polā</em> ‘soft’ from <em>pɔlā</em> ‘shoe’ by vowel quality.",
+   "Open the <a href='dictionary.html'>Dictionary</a> to see IPA, Urdu meaning and the source of each word."
+  ],
+  "sources": "<a href=\"https://en.wikipedia.org/wiki/Hindko\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hindko</a>, <a href=\"https://en.wikipedia.org/wiki/Kohati\" target=\"_blank\" rel=\"noopener\">Wikipedia: Kohati</a>"
+ },
+ {
+  "id": 6,
+  "title": "A proverb",
+  "minutes": 3,
+  "summary": "One matal with its Roman form and meaning.",
+  "body": [
+   "Hindko has a rich heritage of proverbs, called matlaan (singular matal).",
+   "<span class='ur' style='font-size:1.5rem'>جدھر سر ادھر سرہانڑا</span><br>Roman: <em>Jidur sir udur sarhanra</em><br>Meaning: a good person gains respect everywhere."
+  ],
+  "points": [
+   "The Gandhara Hindko Board published 151 Hindko proverbs in 2015.",
+   "Proverbs are a good way to see everyday Hindko vocabulary in use."
+  ],
+  "sources": "<a href=\"https://en.wikipedia.org/wiki/Hindko\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hindko</a>"
+ }
+]

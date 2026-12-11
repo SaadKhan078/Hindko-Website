@@ -1,0 +1,1298 @@
+[
+ {
+  "id": 1,
+  "slug": "lesson-01-nouns",
+  "title": "Nouns",
+  "level": "Beginner",
+  "status": "Partly verified",
+  "summary": "Names of people, places, things and ideas.",
+  "practice": [
+   {
+    "q": "Which word is a noun?",
+    "options": [
+     "goat",
+     "quickly",
+     "and",
+     "run"
+    ],
+    "answer": 0,
+    "explain": "A goat is an animal, so it is a noun."
+   },
+   {
+    "q": "What does the Hindko word “chor” mean?",
+    "options": [
+     "water",
+     "thief",
+     "house",
+     "friend"
+    ],
+    "answer": 1,
+    "explain": "chor means thief (Tanoli Hindko)."
+   },
+   {
+    "q": "Where do Hindko case markers like -nu go?",
+    "options": [
+     "After the noun",
+     "They are not used",
+     "At the start of the sentence",
+     "Before the noun"
+    ],
+    "answer": 0,
+    "explain": "In the examples, markers are attached after the noun, as in nadeem-nu."
+   },
+   {
+    "q": "“gal” means:",
+    "options": [
+     "dry",
+     "wrong",
+     "talk",
+     "book"
+    ],
+    "answer": 2,
+    "explain": "gal (talk), plural gallan."
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "slug": "lesson-02-pronouns",
+  "title": "Pronouns",
+  "level": "Beginner",
+  "status": "Needs research",
+  "summary": "Words that stand in for nouns.",
+  "practice": [
+   {
+    "q": "In “She reads a book”, which word is the pronoun?",
+    "options": [
+     "reads",
+     "book",
+     "She",
+     "a"
+    ],
+    "answer": 2,
+    "explain": "“She” replaces a name."
+   },
+   {
+    "q": "Which word is a question pronoun?",
+    "options": [
+     "green",
+     "table",
+     "run",
+     "what"
+    ],
+    "answer": 3,
+    "explain": "“What” asks about a thing."
+   },
+   {
+    "q": "The Hindko word “ke” means:",
+    "options": [
+     "water",
+     "what",
+     "and",
+     "dry"
+    ],
+    "answer": 1,
+    "explain": "ke = what."
+   },
+   {
+    "q": "Why do we use pronouns?",
+    "options": [
+     "To show the past",
+     "To ask no questions",
+     "To join sentences",
+     "To avoid repeating nouns"
+    ],
+    "answer": 3,
+    "explain": "A pronoun stands in for a noun."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "slug": "lesson-03-verbs",
+  "title": "Verbs",
+  "level": "Beginner",
+  "status": "Verified",
+  "summary": "Action words and how Hindko verb endings work.",
+  "practice": [
+   {
+    "q": "Which ending marks the future in the verified examples?",
+    "options": [
+     "-yaa",
+     "-Daa",
+     "-ne",
+     "-sii"
+    ],
+    "answer": 3,
+    "explain": "paRsii, dassii, tursii all end in -sii."
+   },
+   {
+    "q": "What is the base form of “dasDaa”?",
+    "options": [
+     "sDaa",
+     "Das",
+     "dassii",
+     "dasyaa"
+    ],
+    "answer": 1,
+    "explain": "Remove -Daa to get the base Das."
+   },
+   {
+    "q": "The base form of a Hindko verb is also used as:",
+    "options": [
+     "a command",
+     "a noun",
+     "a plural",
+     "a question word"
+    ],
+    "answer": 0,
+    "explain": "The source says base forms are used as imperatives."
+   },
+   {
+    "q": "“turyaa” is in which time?",
+    "options": [
+     "Command",
+     "Past",
+     "Future",
+     "Present"
+    ],
+    "answer": 1,
+    "explain": "-yaa forms the past."
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "lesson-04-adjectives",
+  "title": "Adjectives",
+  "level": "Beginner",
+  "status": "Partly verified",
+  "summary": "Words that describe nouns.",
+  "practice": [
+   {
+    "q": "Which is an adjective in “a dry leaf”?",
+    "options": [
+     "is",
+     "dry",
+     "a",
+     "leaf"
+    ],
+    "answer": 1,
+    "explain": "“Dry” describes the leaf."
+   },
+   {
+    "q": "“sukkaa” means:",
+    "options": [
+     "talk",
+     "wrong",
+     "young",
+     "dry"
+    ],
+    "answer": 3,
+    "explain": "sukkaa = dry."
+   },
+   {
+    "q": "What does the suffix -ee do in kittaabee?",
+    "options": [
+     "Makes a verb",
+     "Makes an adjective from a noun",
+     "Makes the past",
+     "Makes a plural"
+    ],
+    "answer": 1,
+    "explain": "kittaab (book) + -ee = kittaabee (bookish)."
+   },
+   {
+    "q": "“ghalat” means:",
+    "options": [
+     "small",
+     "wrong",
+     "right",
+     "big"
+    ],
+    "answer": 1,
+    "explain": "ghalat = wrong."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "slug": "lesson-05-adverbs",
+  "title": "Adverbs",
+  "level": "Beginner",
+  "status": "Partly verified",
+  "summary": "Words that tell when, where or how.",
+  "practice": [
+   {
+    "q": "Which word is an adverb of time?",
+    "options": [
+     "table",
+     "write",
+     "yesterday",
+     "blue"
+    ],
+    "answer": 2,
+    "explain": "It tells when."
+   },
+   {
+    "q": "“kall” means:",
+    "options": [
+     "branch",
+     "pain",
+     "thief",
+     "yesterday"
+    ],
+    "answer": 3,
+    "explain": "kall = yesterday (Tanoli)."
+   },
+   {
+    "q": "An adverb mostly describes a:",
+    "options": [
+     "article",
+     "verb",
+     "noun only",
+     "number"
+    ],
+    "answer": 1,
+    "explain": "Adverbs add detail to verbs."
+   },
+   {
+    "q": "“slowly” tells:",
+    "options": [
+     "when",
+     "who",
+     "where",
+     "how"
+    ],
+    "answer": 3,
+    "explain": "It shows manner."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "slug": "lesson-06-prepositions-and-postpositions",
+  "title": "Prepositions and Postpositions",
+  "level": "Beginner",
+  "status": "Partly verified",
+  "summary": "Small words that show relations, placed after the noun in Hindko.",
+  "practice": [
+   {
+    "q": "Where does a Hindko postposition go?",
+    "options": [
+     "At the end of every sentence",
+     "Inside the verb",
+     "After the noun",
+     "Before the noun"
+    ],
+    "answer": 2,
+    "explain": "It is attached after the noun."
+   },
+   {
+    "q": "In “nadeem-nu”, what does -nu show?",
+    "options": [
+     "The receiver",
+     "A question",
+     "The past",
+     "A plural"
+    ],
+    "answer": 0,
+    "explain": "It marks the dative."
+   },
+   {
+    "q": "Which marker shows place in the source?",
+    "options": [
+     "-ne",
+     "-sii",
+     "-te / -uutaa",
+     "-an"
+    ],
+    "answer": 2,
+    "explain": "These are the locative markers."
+   },
+   {
+    "q": "English prepositions go:",
+    "options": [
+     "nowhere",
+     "before the noun",
+     "after the noun",
+     "after the verb"
+    ],
+    "answer": 1,
+    "explain": "In English: to Nadeem."
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "slug": "lesson-07-conjunctions",
+  "title": "Conjunctions",
+  "level": "Beginner",
+  "status": "Partly verified",
+  "summary": "Words that join words and sentences.",
+  "practice": [
+   {
+    "q": "Which word is a conjunction?",
+    "options": [
+     "tree",
+     "but",
+     "happy",
+     "run"
+    ],
+    "answer": 1,
+    "explain": "“But” joins ideas."
+   },
+   {
+    "q": "“yaa” means:",
+    "options": [
+     "and",
+     "what",
+     "or",
+     "dry"
+    ],
+    "answer": 2,
+    "explain": "yaa = or."
+   },
+   {
+    "q": "A conjunction is used to:",
+    "options": [
+     "ask",
+     "join",
+     "name",
+     "describe"
+    ],
+    "answer": 1,
+    "explain": "It joins words or sentences."
+   },
+   {
+    "q": "“tea and milk”: which is the conjunction?",
+    "options": [
+     "milk",
+     "tea",
+     "none",
+     "and"
+    ],
+    "answer": 3,
+    "explain": "“And” joins tea and milk."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "slug": "lesson-08-interjections",
+  "title": "Interjections",
+  "level": "Beginner",
+  "status": "Needs research",
+  "summary": "Short words that show feeling.",
+  "practice": [
+   {
+    "q": "Which word is an interjection?",
+    "options": [
+     "table",
+     "slowly",
+     "Wow",
+     "and"
+    ],
+    "answer": 2,
+    "explain": "It shows surprise."
+   },
+   {
+    "q": "Interjections show:",
+    "options": [
+     "time",
+     "feeling",
+     "place",
+     "number"
+    ],
+    "answer": 1,
+    "explain": "They express emotion."
+   },
+   {
+    "q": "Which mark often follows an interjection in English?",
+    "options": [
+     "!",
+     ",",
+     "-",
+     "?"
+    ],
+    "answer": 0,
+    "explain": "The exclamation mark."
+   },
+   {
+    "q": "“Ouch!” shows:",
+    "options": [
+     "place",
+     "time",
+     "joy only",
+     "pain"
+    ],
+    "answer": 3,
+    "explain": "It is a cry of pain."
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "slug": "lesson-09-articles-and-determiners",
+  "title": "Articles and Determiners",
+  "level": "Beginner",
+  "status": "Needs research",
+  "summary": "Small words before nouns, such as a, an, the, this, some.",
+  "practice": [
+   {
+    "q": "Which is an article?",
+    "options": [
+     "run",
+     "slowly",
+     "the",
+     "blue"
+    ],
+    "answer": 2,
+    "explain": "“The” is an article."
+   },
+   {
+    "q": "Kohati “hik” means:",
+    "options": [
+     "two",
+     "ten",
+     "one",
+     "three"
+    ],
+    "answer": 2,
+    "explain": "hik = one."
+   },
+   {
+    "q": "Kohati “trae” means:",
+    "options": [
+     "five",
+     "three",
+     "nine",
+     "one"
+    ],
+    "answer": 1,
+    "explain": "trae = three."
+   },
+   {
+    "q": "“Some” is a:",
+    "options": [
+     "verb",
+     "adverb",
+     "noun",
+     "determiner"
+    ],
+    "answer": 3,
+    "explain": "It tells how many."
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "slug": "lesson-10-singular-and-plural",
+  "title": "Singular and Plural",
+  "level": "Beginner",
+  "status": "Partly verified",
+  "summary": "One or many.",
+  "practice": [
+   {
+    "q": "Plural of Hindko “chowk”:",
+    "options": [
+     "chowksii",
+     "chowkan",
+     "chowkii",
+     "chowkyaa"
+    ],
+    "answer": 1,
+    "explain": "chowk → chowkan."
+   },
+   {
+    "q": "Plural of “gal”:",
+    "options": [
+     "gallan",
+     "galne",
+     "galsii",
+     "galyaa"
+    ],
+    "answer": 0,
+    "explain": "gal → gallan."
+   },
+   {
+    "q": "Plural means:",
+    "options": [
+     "one",
+     "past",
+     "feminine",
+     "more than one"
+    ],
+    "answer": 3,
+    "explain": "Plural = many."
+   },
+   {
+    "q": "Which verb form matches a masculine plural in the source?",
+    "options": [
+     "likhsii",
+     "likhDe hain",
+     "likhDaa hai",
+     "likhDii hai"
+    ],
+    "answer": 1,
+    "explain": "The verb changes with number."
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "slug": "lesson-11-masculine-and-feminine",
+  "title": "Masculine and Feminine",
+  "level": "Beginner",
+  "status": "Partly verified",
+  "summary": "Gender of nouns and how verbs follow it.",
+  "practice": [
+   {
+    "q": "Feminine form of “bakraa”:",
+    "options": [
+     "bakrsii",
+     "bakre",
+     "bakran",
+     "bakrii"
+    ],
+    "answer": 3,
+    "explain": "bakraa (M) → bakrii (F)."
+   },
+   {
+    "q": "Hindko has how many genders?",
+    "options": [
+     "Two",
+     "One",
+     "Four",
+     "Three"
+    ],
+    "answer": 0,
+    "explain": "Masculine and feminine."
+   },
+   {
+    "q": "Which verb form agrees with a feminine subject?",
+    "options": [
+     "likhDii",
+     "likhyaa",
+     "likhDe",
+     "likhDaa"
+    ],
+    "answer": 0,
+    "explain": "-ii is the feminine form here."
+   },
+   {
+    "q": "“anDii” is used with a:",
+    "options": [
+     "plural verb only",
+     "feminine noun",
+     "question",
+     "masculine noun"
+    ],
+    "answer": 1,
+    "explain": "anDii agrees with feminine bakrii."
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "slug": "lesson-12-tenses",
+  "title": "Tenses",
+  "level": "Intermediate",
+  "status": "Partly verified",
+  "summary": "Present, past and future.",
+  "practice": [
+   {
+    "q": "Which ending is used for the future?",
+    "options": [
+     "-Daa",
+     "-sii",
+     "-nu",
+     "-yaa"
+    ],
+    "answer": 1,
+    "explain": "Future uses -sii."
+   },
+   {
+    "q": "“Nasim-ne kaTaab paRii” is in the:",
+    "options": [
+     "command",
+     "past",
+     "present",
+     "future"
+    ],
+    "answer": 1,
+    "explain": "paRii is a past form."
+   },
+   {
+    "q": "In the present, the verb agrees with the:",
+    "options": [
+     "comma",
+     "subject",
+     "adjective",
+     "time"
+    ],
+    "answer": 1,
+    "explain": "Present forms follow the subject."
+   },
+   {
+    "q": "In the past with -ne, the verb agrees with the:",
+    "options": [
+     "tense",
+     "object",
+     "verb",
+     "place"
+    ],
+    "answer": 1,
+    "explain": "The source shows agreement with the object."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "slug": "lesson-13-subject-verb-and-object",
+  "title": "Subject, Verb and Object",
+  "level": "Beginner",
+  "status": "Verified",
+  "summary": "The three main parts of a sentence.",
+  "practice": [
+   {
+    "q": "Normal Hindko word order is:",
+    "options": [
+     "SVO",
+     "VSO",
+     "SOV",
+     "OVS"
+    ],
+    "answer": 2,
+    "explain": "The source says the canonical order is SOV."
+   },
+   {
+    "q": "In “Nasim-ne kaTaab paRii”, the object is:",
+    "options": [
+     "paRii",
+     "Nasim-ne",
+     "none",
+     "kaTaab"
+    ],
+    "answer": 3,
+    "explain": "The book receives the action."
+   },
+   {
+    "q": "The verb in Hindko usually comes:",
+    "options": [
+     "last",
+     "anywhere with no pattern",
+     "second",
+     "first"
+    ],
+    "answer": 0,
+    "explain": "In SOV the verb is last."
+   },
+   {
+    "q": "The subject is:",
+    "options": [
+     "who does the action",
+     "the time",
+     "the action",
+     "the place"
+    ],
+    "answer": 0,
+    "explain": "Subject = doer."
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "slug": "lesson-14-sentence-structure",
+  "title": "Sentence Structure",
+  "level": "Intermediate",
+  "status": "Verified",
+  "summary": "How the parts of a Hindko sentence fit together.",
+  "practice": [
+   {
+    "q": "In “Nasim-sun nadeem-nu golii diTii”, who receives the ball?",
+    "options": [
+     "Nasim",
+     "Nadeem",
+     "Nobody",
+     "The verb"
+    ],
+    "answer": 1,
+    "explain": "nadeem-nu marks the receiver."
+   },
+   {
+    "q": "Why can Hindko word order change?",
+    "options": [
+     "There are no rules",
+     "Verbs are optional",
+     "It cannot change",
+     "Markers show each word's job"
+    ],
+    "answer": 3,
+    "explain": "Case markers keep meaning clear."
+   },
+   {
+    "q": "The canonical order is:",
+    "options": [
+     "SVO",
+     "SOV",
+     "VSO",
+     "OSV"
+    ],
+    "answer": 1,
+    "explain": "Subject, Object, Verb."
+   },
+   {
+    "q": "Where does the helper “hai” go?",
+    "options": [
+     "Before the subject",
+     "It is not used",
+     "After the main verb",
+     "In the middle of a noun"
+    ],
+    "answer": 2,
+    "explain": "likhDii hai."
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "slug": "lesson-15-sentence-formation",
+  "title": "Sentence Formation",
+  "level": "Intermediate",
+  "status": "Partly verified",
+  "summary": "Build a sentence step by step.",
+  "practice": [
+   {
+    "q": "Complete the pattern: Subject + Object + ____ + hai",
+    "options": [
+     "comma",
+     "noun",
+     "article",
+     "verb"
+    ],
+    "answer": 3,
+    "explain": "The verb comes before hai."
+   },
+   {
+    "q": "In “Nasim-ne bakrii anDii”, why is the verb anDii?",
+    "options": [
+     "It is future",
+     "bakrii is feminine",
+     "Nasim is feminine",
+     "It is plural"
+    ],
+    "answer": 1,
+    "explain": "The verb agrees with the object."
+   },
+   {
+    "q": "Which is correct for a masculine goat?",
+    "options": [
+     "Nasim-ne bakraa anDii",
+     "Nasim-ne bakrii anDiaa",
+     "anDii Nasim bakrii",
+     "Nasim-ne bakraa anDiaa"
+    ],
+    "answer": 3,
+    "explain": "Masculine object takes the masculine verb."
+   },
+   {
+    "q": "Step 1 in building a sentence is to choose the:",
+    "options": [
+     "plural",
+     "subject",
+     "comma",
+     "adjective"
+    ],
+    "answer": 1,
+    "explain": "Start with who."
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "slug": "lesson-16-positive-negative-and-interrogative-sentences",
+  "title": "Positive, Negative and Interrogative Sentences",
+  "level": "Intermediate",
+  "status": "Needs research",
+  "summary": "Statements, “no” sentences and questions.",
+  "practice": [
+   {
+    "q": "Which is a negative sentence?",
+    "options": [
+     "Does she read?",
+     "She is reading.",
+     "She reads.",
+     "She does not read."
+    ],
+    "answer": 3,
+    "explain": "It says no."
+   },
+   {
+    "q": "Which is a question?",
+    "options": [
+     "She did not read.",
+     "Does she read?",
+     "She reads.",
+     "Read!"
+    ],
+    "answer": 1,
+    "explain": "It asks."
+   },
+   {
+    "q": "“ke” means:",
+    "options": [
+     "and",
+     "not",
+     "yesterday",
+     "what"
+    ],
+    "answer": 3,
+    "explain": "ke = what."
+   },
+   {
+    "q": "“kuuRii nazam likhDii hai” is:",
+    "options": [
+     "positive",
+     "negative",
+     "a command",
+     "a question"
+    ],
+    "answer": 0,
+    "explain": "It states a fact."
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "slug": "lesson-17-active-and-passive-voice",
+  "title": "Active and Passive Voice",
+  "level": "Advanced",
+  "status": "Needs research",
+  "summary": "Who does the action, or who receives it.",
+  "practice": [
+   {
+    "q": "Which is passive?",
+    "options": [
+     "The girl wrote a poem.",
+     "The girl writes.",
+     "Write a poem.",
+     "A poem was written by the girl."
+    ],
+    "answer": 3,
+    "explain": "The receiver is first."
+   },
+   {
+    "q": "Active voice puts which first?",
+    "options": [
+     "The time",
+     "The receiver",
+     "The doer",
+     "The place"
+    ],
+    "answer": 2,
+    "explain": "Doer first."
+   },
+   {
+    "q": "-ne agreement with the object is:",
+    "options": [
+     "the passive",
+     "a question",
+     "not the passive",
+     "a plural"
+    ],
+    "answer": 2,
+    "explain": "It is ergative agreement."
+   },
+   {
+    "q": "“The ball was kicked” is:",
+    "options": [
+     "a command",
+     "a question",
+     "active",
+     "passive"
+    ],
+    "answer": 3,
+    "explain": "The receiver is the subject."
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "slug": "lesson-18-direct-and-indirect-speech",
+  "title": "Direct and Indirect Speech",
+  "level": "Advanced",
+  "status": "Needs research",
+  "summary": "Quoting someone, or reporting what they said.",
+  "practice": [
+   {
+    "q": "Which is direct speech?",
+    "options": [
+     "He said that he was hungry.",
+     "Is he hungry?",
+     "He is hungry.",
+     "He said, “I am hungry.”"
+    ],
+    "answer": 3,
+    "explain": "It repeats exact words."
+   },
+   {
+    "q": "Indirect speech reports:",
+    "options": [
+     "nothing",
+     "what was said",
+     "only questions",
+     "only commands"
+    ],
+    "answer": 1,
+    "explain": "It is a report."
+   },
+   {
+    "q": "Quotation marks are used in:",
+    "options": [
+     "all nouns",
+     "indirect speech",
+     "direct speech",
+     "plurals"
+    ],
+    "answer": 2,
+    "explain": "They mark exact words."
+   },
+   {
+    "q": "“She said that she was late” is:",
+    "options": [
+     "a question",
+     "a command",
+     "direct",
+     "indirect"
+    ],
+    "answer": 3,
+    "explain": "It is reported."
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "slug": "lesson-19-punctuation",
+  "title": "Punctuation",
+  "level": "Advanced",
+  "status": "Needs research",
+  "summary": "Marks that organise writing.",
+  "practice": [
+   {
+    "q": "Which mark ends a question in English?",
+    "options": [
+     ",",
+     "?",
+     "!",
+     "."
+    ],
+    "answer": 1,
+    "explain": "The question mark."
+   },
+   {
+    "q": "Hindko is written in:",
+    "options": [
+     "Devanagari",
+     "Latin only",
+     "Gurmukhi only",
+     "Perso-Arabic script"
+    ],
+    "answer": 3,
+    "explain": "It is generally written in Perso-Arabic script."
+   },
+   {
+    "q": "A comma shows:",
+    "options": [
+     "a plural",
+     "the end of a book",
+     "a question",
+     "a short pause"
+    ],
+    "answer": 3,
+    "explain": "Commas separate parts."
+   },
+   {
+    "q": "The Arabic-script question mark looks like:",
+    "options": [
+     "؟",
+     "۔",
+     "?",
+     "!"
+    ],
+    "answer": 0,
+    "explain": "Arabic ؟"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "slug": "lesson-20-clauses-and-phrases",
+  "title": "Clauses and Phrases",
+  "level": "Advanced",
+  "status": "Partly verified",
+  "summary": "Groups of words inside a sentence.",
+  "practice": [
+   {
+    "q": "A clause must have:",
+    "options": [
+     "only an adjective",
+     "a subject and a verb",
+     "only a noun",
+     "a comma"
+    ],
+    "answer": 1,
+    "explain": "Clause = subject + verb."
+   },
+   {
+    "q": "“likhDii hai” is a:",
+    "options": [
+     "clause with subject",
+     "interjection",
+     "noun phrase",
+     "verb phrase"
+    ],
+    "answer": 3,
+    "explain": "Main verb plus helper."
+   },
+   {
+    "q": "“Nasim-ne” is a:",
+    "options": [
+     "verb phrase",
+     "question",
+     "noun phrase",
+     "conjunction"
+    ],
+    "answer": 2,
+    "explain": "Noun plus marker."
+   },
+   {
+    "q": "“in the garden” is a:",
+    "options": [
+     "sentence",
+     "verb",
+     "clause",
+     "phrase"
+    ],
+    "answer": 3,
+    "explain": "It has no verb."
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "slug": "lesson-21-question-formation",
+  "title": "Question Formation",
+  "level": "Intermediate",
+  "status": "Partly verified",
+  "summary": "How to ask questions.",
+  "practice": [
+   {
+    "q": "Which is a question word?",
+    "options": [
+     "small",
+     "blue",
+     "where",
+     "write"
+    ],
+    "answer": 2,
+    "explain": "It asks about place."
+   },
+   {
+    "q": "Hindko “ke” means:",
+    "options": [
+     "who",
+     "or",
+     "what",
+     "and"
+    ],
+    "answer": 2,
+    "explain": "ke = what."
+   },
+   {
+    "q": "“How are you?” asks about:",
+    "options": [
+     "state",
+     "place",
+     "number",
+     "time"
+    ],
+    "answer": 0,
+    "explain": "It asks how."
+   },
+   {
+    "q": "A yes/no question can be answered with:",
+    "options": [
+     "a place",
+     "a name",
+     "yes or no",
+     "a number"
+    ],
+    "answer": 2,
+    "explain": "That is the type."
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "slug": "lesson-22-word-formation",
+  "title": "Word Formation",
+  "level": "Intermediate",
+  "status": "Partly verified",
+  "summary": "How new words are made.",
+  "practice": [
+   {
+    "q": "kittaab + -ee =",
+    "options": [
+     "kittaabee",
+     "kittaabsii",
+     "kittaabyaa",
+     "kittaabne"
+    ],
+    "answer": 0,
+    "explain": "-ee makes an adjective."
+   },
+   {
+    "q": "Which ending makes the future?",
+    "options": [
+     "-sii",
+     "-nu",
+     "-an",
+     "-ee"
+    ],
+    "answer": 0,
+    "explain": "Future ending."
+   },
+   {
+    "q": "Which ending makes a plural?",
+    "options": [
+     "-yaa",
+     "-ee",
+     "-an",
+     "-sii"
+    ],
+    "answer": 2,
+    "explain": "chowk → chowkan."
+   },
+   {
+    "q": "Word formation means:",
+    "options": [
+     "making new word forms",
+     "only sounds",
+     "only grammar tests",
+     "only spelling"
+    ],
+    "answer": 0,
+    "explain": "It builds words."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "slug": "lesson-23-parts-of-speech",
+  "title": "Parts of Speech",
+  "level": "Beginner",
+  "status": "Partly verified",
+  "summary": "The eight kinds of words and Hindko examples.",
+  "practice": [
+   {
+    "q": "“chor” is a:",
+    "options": [
+     "conjunction",
+     "adverb",
+     "noun",
+     "verb"
+    ],
+    "answer": 2,
+    "explain": "It names a person."
+   },
+   {
+    "q": "“yaa” is a:",
+    "options": [
+     "verb",
+     "conjunction",
+     "noun",
+     "adjective"
+    ],
+    "answer": 1,
+    "explain": "It joins."
+   },
+   {
+    "q": "“nikkaa” is a:",
+    "options": [
+     "pronoun",
+     "adverb",
+     "noun",
+     "adjective"
+    ],
+    "answer": 3,
+    "explain": "It describes."
+   },
+   {
+    "q": "Hindko -nu is a:",
+    "options": [
+     "noun",
+     "adjective",
+     "verb",
+     "postposition"
+    ],
+    "answer": 3,
+    "explain": "It follows the noun."
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "slug": "lesson-24-basic-to-advanced-grammar-rules",
+  "title": "Basic to Advanced Grammar Rules",
+  "level": "Advanced",
+  "status": "Partly verified",
+  "summary": "All verified rules in one place.",
+  "practice": [
+   {
+    "q": "Which marker shows the doer in a past sentence?",
+    "options": [
+     "-an",
+     "-nu",
+     "-ne / -sun",
+     "-te"
+    ],
+    "answer": 2,
+    "explain": "Ergative markers."
+   },
+   {
+    "q": "The base verb is also the:",
+    "options": [
+     "command",
+     "plural",
+     "noun",
+     "question"
+    ],
+    "answer": 0,
+    "explain": "Imperative."
+   },
+   {
+    "q": "Past tense with -ne: the verb agrees with the:",
+    "options": [
+     "object",
+     "subject",
+     "place",
+     "time"
+    ],
+    "answer": 0,
+    "explain": "See bakrii anDii."
+   },
+   {
+    "q": "Which is NOT yet verified here?",
+    "options": [
+     "SOV order",
+     "-an plural",
+     "Hindko personal pronouns",
+     "-sii future"
+    ],
+    "answer": 2,
+    "explain": "Pronouns need research."
+   }
+  ]
+ }
+]

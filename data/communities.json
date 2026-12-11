@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Swati (Pashtun)",
+  "group": "Pashtun tribes",
+  "status": "documented",
+  "text": "In Hazara, many Swatis speak Hindko as a mother tongue. Rensch reports they are said to have formerly spoken Pashto in lower Swat and to have adopted Hindko after moving across the Indus.",
+  "caveat": "Only some Swatis speak Hindko. Elsewhere Swatis speak other languages.",
+  "source": "Rensch (1992), pp. 4–5, 10–11"
+ },
+ {
+  "name": "Tahirkheli (Pashtun)",
+  "group": "Pashtun tribes",
+  "status": "claimed",
+  "text": "The Tahirkhelis claim they migrated from Afghanistan to Hazara in the 18th century. Some speak Hindko as a mother tongue, others as a second language.",
+  "caveat": "The migration is a claim of the group. Not all members speak Hindko.",
+  "source": "Rensch (1992), pp. 10–11"
+ },
+ {
+  "name": "Yusufzai, Jadoon and Tareen (Pashtun)",
+  "group": "Pashtun tribes",
+  "status": "documented",
+  "text": "Rensch reports Pashtuns of these groups who have replaced Pashto with Hindko in Hazara.",
+  "caveat": "This describes particular communities, not the whole tribes.",
+  "source": "Rensch (1992), pp. 10–11"
+ },
+ {
+  "name": "Sayyids",
+  "group": "Other communities",
+  "status": "claimed",
+  "text": "Many Hindko speakers are Sayyids. They are said to have come in the early centuries of Islamic history, and many live in the Peshawar area.",
+  "caveat": "The arrival is tradition. Many Sayyids speak other languages.",
+  "source": "Rensch (1992), pp. 10–11"
+ },
+ {
+  "name": "Awans",
+  "group": "Other communities",
+  "status": "documented",
+  "text": "Large numbers of Hindko speakers are Awans, particularly in Attock District and Hazara Division.",
+  "caveat": "Awans live in many regions and speak various languages.",
+  "source": "Rensch (1992), pp. 10–11"
+ },
+ {
+  "name": "Tanolis",
+  "group": "Other communities",
+  "status": "documented",
+  "text": "The Tanoli of Tanawal give their name to the dialect called Tanoli, Tanawali or Tinauli.",
+  "caveat": "The dialect is named for the area and people. Not every Tanoli speaks it.",
+  "source": "Wikipedia: Hindko"
+ },
+ {
+  "name": "Gujjars",
+  "group": "Other communities",
+  "status": "documented",
+  "text": "In Jammun (Haripur area) significant numbers of Gujjars have adopted Hindko as their first language. Hazara also has Gujjars and Khokhars who speak Hindko as a mother tongue.",
+  "caveat": "Many Gujjars speak Gojri or other languages.",
+  "source": "Rensch (1992); Dikshit and Dikshit"
+ },
+ {
+  "name": "Mughals, Bulghadris, Turks, Qureshis, Maliks and Khokhars",
+  "group": "Other communities",
+  "status": "documented",
+  "text": "Rensch and other sources list members of these groups among Hindko speakers.",
+  "caveat": "The sources name the groups but give no detail. Language use varies.",
+  "source": "Rensch (1992); Wikipedia: Hindkowans"
+ },
+ {
+  "name": "Hindu and Sikh Hindkis",
+  "group": "Historic communities",
+  "status": "documented",
+  "text": "Before 1947 many Hindko speakers in the cities of the North-West Frontier were Hindus and Sikhs, mainly traders. They had settled as far as Afghanistan and Kalat. Most migrated to India at Partition and are now absorbed into the Punjabi community.",
+  "caveat": "These are religious communities. Hindko was one of their languages.",
+  "source": "Wikipedia: Hindkowans; Pehrson and Barth (1966); Wyeth (2018)"
+ },
+ {
+  "name": "Hazarewal",
+  "group": "Regional identities",
+  "status": "documented",
+  "text": "A collective name for Hindko-speaking people of the Hazara Division.",
+  "caveat": "A place name, not a tribe. Not everyone from Hazara speaks Hindko.",
+  "source": "Wikipedia: Hindkowans"
+ },
+ {
+  "name": "Pishoris and Kohatis",
+  "group": "Regional identities",
+  "status": "documented",
+  "text": "Names for the urban Hindko-speaking settlers of Peshawar and Kohat.",
+  "caveat": "City names, not tribes. Hindko is weakening in these cities.",
+  "source": "Wikipedia: Hindkowans"
+ },
+ {
+  "name": "Neelum Valley and Kashmir communities",
+  "group": "Regional identities",
+  "status": "documented",
+  "text": "Hindko, locally called Parmi, is the main language of the Neelum Valley and is spoken across the Line of Control.",
+  "caveat": "A language label for several communities.",
+  "source": "Wikipedia: Hindko"
+ }
+]

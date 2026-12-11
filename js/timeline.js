@@ -1,0 +1,5 @@
+(async()=>{const d=await loadJSON("timeline.json"),box=$("#tl");if(!d){box.innerHTML="<li>"+LOADERR+"</li>";return}
+const lab={documented:"Documented",claimed:"Said or claimed",debated:"Debated"},cls={documented:"tg-doc",claimed:"tg-claim",debated:"tg-debate"};let f="all";
+$("#tlfilter").innerHTML=[["all","All"],["documented","Documented"],["claimed","Said or claimed"],["debated","Debated"]].map(x=>`<button class="tab${x[0]==="all"?" on":""}" data-f="${x[0]}">${x[1]}</button>`).join("");
+function render(){box.innerHTML=d.filter(x=>f==="all"||x.status===f).sort((a,b)=>a.sort-b.sort).map(x=>`<li class="tl-item"><span class="tl-year">${x.year}</span><div class="card"><span class="tg ${cls[x.status]}">${lab[x.status]}</span><h3>${x.title}</h3><p>${x.text}</p><p class="src">Source: ${esc(x.source)}</p></div></li>`).join("")||"<li>No entries.</li>"}
+$("#tlfilter").onclick=e=>{if(e.target.dataset.f){f=e.target.dataset.f;$$("#tlfilter .tab").forEach(b=>b.classList.toggle("on",b===e.target));render()}};render()})();
