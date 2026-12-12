@@ -20,4 +20,4 @@ function autoReveal(){$$("main .card:not(.wotd), main .row, main .lcard, main .s
  if(el.closest(".hero")||el.closest("#lesson-view")||el.dataset.rv)return;el.dataset.rv=1;const sib=[...el.parentNode.children].indexOf(el);el.style.setProperty("--d",Math.min(sib,8)*.06+"s");el.classList.add("reveal");
  const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();el.classList.add("in");setTimeout(()=>el.classList.remove("reveal","in"),1000)}},{threshold:.08,rootMargin:"0px 0px -4% 0px"});o.observe(el)});
  $$(".stat b").forEach(b=>{if(!b.dataset.cv){b.dataset.cv=1;cio.observe(b)}})}
-autoReveal();let rt;new MutationObserver(()=>{clearTimeout(rt);rt=setTimeout(autoReveal,60)}).observe($("#main"),{childList:true,subtree:true});
+autoReveal();let rt;const mainEl=$("#main")||document.body;new MutationObserver(()=>{clearTimeout(rt);rt=setTimeout(autoReveal,60)}).observe(mainEl,{childList:true,subtree:true});

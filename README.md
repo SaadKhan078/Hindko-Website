@@ -20,3 +20,6 @@ data/library.json; add `cover` (image URL or assets/images path) for book covers
 
 ## History and Origins
 Pages: history.html, origins.html, tribes.html, dialects.html, timeline.html. Data: data/timeline.json and data/communities.json (each entry has a status: documented, claimed or debated, and a source). Add entries only with a source.
+
+## Geographic distribution
+geography.html with data/regions.json (district shares, speakers, dialects, sources and methodology). Percentages come only from published census figures; anything else is marked Unknown. To add a district, add an entry with its source and status (census, derived or unknown).
