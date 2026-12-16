@@ -2,9 +2,30 @@
  {
   "kind": "video",
   "title": "Zaeem speaking Southern Hindko and Northern Pashto",
-  "desc": "A short conversation recorded at Wikimania 2016. It includes some Pashto as well as Southern Hindko.",
-  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zaeem_speaking_Hindko.MTS.webm",
-  "credit": "Recorded by Satdeep Gill for Wikitongues, CC BY-SA 4.0",
-  "page": "https://wikitongues.org/videos/zaeem_20160721_hnd-pbu/"
+  "desc": "A 1 minute 2 second conversation recorded at Wikimania 2016. It includes some Pashto as well as Southern Hindko.",
+  "embed": "https://commons.wikimedia.org/wiki/File:Zaeem_speaking_Hindko.MTS.webm?embedplayer=yes",
+  "credit": "Recorded by Satdeep Gill for Wikitongues. Licence: CC BY-SA 4.0. Source: Wikimedia Commons, “Zaeem speaking Hindko.MTS.webm”.",
+  "sources": [
+   "assets/video/zaeem-hindko.mp4",
+   "assets/video/zaeem-hindko.webm",
+   "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d3/Zaeem_speaking_Hindko.MTS.webm/Zaeem_speaking_Hindko.MTS.webm.360p.vp9.webm",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d3/Zaeem_speaking_Hindko.MTS.webm",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Zaeem_speaking_Hindko.MTS.webm"
+  ]
+ },
+ {
+  "kind": "video",
+  "title": "Conversational Peshawari Hindko (Peshori), Oxford UK",
+  "desc": "A 1 minute 22 second sample of Peshawari Hindko spoken by Peshawaris in Oxford.",
+  "embed": "https://commons.wikimedia.org/wiki/File:Sample_of_conversational_Peshawari_Hindko_(Peshori)_spoken_by_Peshawaris_in_Oxford,_UK.webm?embedplayer=yes",
+  "credit": "Source: Wikimedia Commons, Category: Hindko language (open licence, see the file page for the author and licence).",
+  "sources": [
+   "assets/video/peshawari-hindko-oxford.mp4",
+   "assets/video/peshawari-hindko-oxford.webm",
+   "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b5/Sample_of_conversational_Peshawari_Hindko_(Peshori)_spoken_by_Peshawaris_in_Oxford%2C_UK.webm/Sample_of_conversational_Peshawari_Hindko_(Peshori)_spoken_by_Peshawaris_in_Oxford%2C_UK.webm.480p.vp9.webm",
+   "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b5/Sample_of_conversational_Peshawari_Hindko_(Peshori)_spoken_by_Peshawaris_in_Oxford%2C_UK.webm/Sample_of_conversational_Peshawari_Hindko_(Peshori)_spoken_by_Peshawaris_in_Oxford%2C_UK.webm.360p.vp9.webm",
+   "https://upload.wikimedia.org/wikipedia/commons/b/b5/Sample_of_conversational_Peshawari_Hindko_(Peshori)_spoken_by_Peshawaris_in_Oxford%2C_UK.webm",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Sample_of_conversational_Peshawari_Hindko_(Peshori)_spoken_by_Peshawaris_in_Oxford%2C_UK.webm"
+  ]
  }
 ]

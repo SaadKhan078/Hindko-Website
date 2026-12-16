@@ -1,0 +1,121 @@
+{
+ "pairs": [
+  {
+   "meaning": "Thursday",
+   "a": {
+    "label": "Awankari (Muslim speakers)",
+    "form": "zumerāt",
+    "ipa": "/zʊmerɑt/"
+   },
+   "b": {
+    "label": "Awankari (Hindu speakers)",
+    "form": "virvār",
+    "ipa": "/ʋirʋar/"
+   },
+   "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+   "url": "https://en.wikipedia.org/wiki/Awankari_dialect"
+  },
+  {
+   "meaning": "to bathe",
+   "a": {
+    "label": "Awankari (Muslim speakers)",
+    "form": "dhāvuṇ",
+    "ipa": "/ɖʱɑʋʊɳ/"
+   },
+   "b": {
+    "label": "Awankari (Hindu speakers)",
+    "form": "nhauṇ",
+    "ipa": "/nɦɔɳ/"
+   },
+   "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+   "url": "https://en.wikipedia.org/wiki/Awankari_dialect"
+  },
+  {
+   "meaning": "where?",
+   "a": {
+    "label": "Awankari (Muslim speakers)",
+    "form": "kattʰe",
+    "ipa": "/kʌttʰe/"
+   },
+   "b": {
+    "label": "Awankari (Hindu speakers)",
+    "form": "kitthe",
+    "ipa": "/kɪttʰe/"
+   },
+   "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+   "url": "https://en.wikipedia.org/wiki/Awankari_dialect"
+  },
+  {
+   "meaning": "daughter",
+   "a": {
+    "label": "Peshawari",
+    "form": "thī",
+    "ipa": "/tˀîː/"
+   },
+   "b": {
+    "label": "Southern varieties",
+    "form": "dhī",
+    "ipa": "/dʱiː/"
+   },
+   "source": "Wikipedia: Hindko",
+   "url": "https://en.wikipedia.org/wiki/Hindko"
+  }
+ ],
+ "columns": [
+  "Awankari",
+  "Kohati",
+  "Peshawari",
+  "Hazara (Abbottabad)",
+  "Tanawal",
+  "Azad Kashmir"
+ ],
+ "rows": [
+  {
+   "feature": "Voiced aspirates (bh, dh, gh)",
+   "cells": [
+    "Kept",
+    "Kept",
+    "Lost",
+    "Lost",
+    "—",
+    "Kept (Neelum)"
+   ]
+  },
+  {
+   "feature": "Tone",
+   "cells": [
+    "—",
+    "—",
+    "Glottalised: tˀîː",
+    "Low rising tone: kòṛā",
+    "—",
+    "—"
+   ]
+  },
+  {
+   "feature": "ch and j sounds",
+   "cells": [
+    "Stops",
+    "—",
+    "—",
+    "Affricates",
+    "—",
+    "—"
+   ]
+  },
+  {
+   "feature": "Nasal vowels",
+   "cells": [
+    "Long and short",
+    "—",
+    "—",
+    "Long and short",
+    "Long only",
+    "Long only"
+   ]
+  }
+ ],
+ "note": "“—” means the sources used do not say. “Lost” is stated for most varieties other than Awankari, Kohati and Neelum. Source: Wikipedia: Hindko, and the Awankari and Kohati articles.",
+ "source": "Wikipedia: Hindko",
+ "url": "https://en.wikipedia.org/wiki/Hindko"
+}

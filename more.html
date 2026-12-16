@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>More to Explore | HINDKO</title><meta name="description" content="Hindko word of the day, proverb, famous people, grammar practice, search by English, Urdu or Roman Hindko, dialect comparison, and a form to send your own Hindko words.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/animations.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap bar"><a class="logo" href="index.html" aria-label="HINDKO home"><span class="lg"><svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path pathLength="1" d="M9 9H31V31H9Z"/><path pathLength="1" d="M20 1L39 20L20 39L1 20Z"/></svg><i class="lh">ہ</i></span><span class="wm" aria-hidden="true"><b style="--i:0">H</b><b style="--i:1">I</b><b style="--i:2">N</b><b style="--i:3">D</b><b style="--i:4">K</b><b style="--i:5">O</b></span></a>
+<nav id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="history.html">History</a></li><li><a href="alphabet.html">Alphabet</a></li><li><a href="dictionary.html">Dictionary</a></li><li><a href="learn.html">Learn</a></li><li><a href="vocabulary.html">Vocabulary</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="library.html">Library</a></li><li><a href="audio.html">Audio</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<a class="icon-btn" href="dictionary.html?focus=1" aria-label="Search the dictionary">&#128269;</a>
+<button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">&#9776;</button></div></header>
+<main id="main"><section class="page-head"><div class="wrap"><h1>More to Explore</h1><p>Small tools and facts, all built from the sources used on this site.</p></div></section>
+<section class="wrap"><div class="tabs"><a class="tab" href="#word">Word of the day</a><a class="tab" href="#proverb">Proverb</a><a class="tab" href="#people">People</a><a class="tab" href="#practice">Practice</a><a class="tab" href="#search">Search</a><a class="tab" href="#daily">Everyday sentences</a><a class="tab" href="#compare">Dialects</a><a class="tab" href="#submit">Send a word</a></div>
+<h2 class="sec" id="word" data-n="01">Hindko word of the day</h2><div class="card" id="mwotd"><div class="spin"></div></div><p><button class="tab" id="mwnext" type="button">Show another word</button></p>
+<h2 class="sec" id="proverb" data-n="02">Hindko proverb (matal)</h2><div class="card proverb" id="mprov"><div class="spin"></div></div><p class="src" id="mprovnote"></p><p><button class="tab" id="mpnext" type="button" hidden>Another proverb</button></p>
+<h2 class="sec" id="people" data-n="03">Famous people linked with Hindko</h2><p class="note" id="mpnote"></p><div class="tabs" id="mpfilter"></div><div class="grid g3" id="mpeople"><div class="spin"></div></div>
+<h2 class="sec" id="practice" data-n="04">Grammar practice</h2><p class="muted">Random questions from the Academy lessons. Every answer has an explanation.</p>
+<div class="card"><label for="mgl">Choose a lesson</label><select id="mgl"></select><p><button class="btn" id="mgstart" type="button">Start 10 questions</button></p><div id="mgp"></div></div>
+<h2 class="sec" id="search" data-n="05">Search in English, Urdu or Roman Hindko</h2><div class="search"><label class="sr" for="ms">Search</label><input id="ms" type="search" placeholder="Type thief, چور or baang…" autocomplete="off"></div>
+<div class="tabs" id="msmode"></div><p class="muted" id="mscount"></p><div class="list" id="mres"></div>
+<h2 class="sec" id="daily" data-n="06">Everyday sentences</h2><p class="muted">Real sentences about daily things, with English and Urdu meanings. They come from a study of Neelum Hindko, so other dialects may say them differently.</p><div class="list" id="mdaily"><div class="spin"></div></div>
+<h2 class="sec" id="compare" data-n="07">Dialect comparison</h2><div id="mcmp"><div class="spin"></div></div>
+<h2 class="sec" id="submit" data-n="08">Send us your own Hindko words</h2>
+<form id="msub" class="card" novalidate><p class="note">Nothing is sent automatically, because this site has no server. Fill in the form, then open it in your email app or copy it. Words are added only with a clear source, such as a speaker, a book or a place, and ideally after a Hindko speaker or linguist has confirmed them.</p>
+<label for="st">Type</label><select id="st"><option>Word</option><option>Phrase</option><option>Proverb</option></select>
+<label for="sr">Hindko in Roman letters *</label><input id="sr" required><small class="err" id="e-sr"></small>
+<label for="ss">Hindko in Urdu script (optional)</label><input id="ss" dir="rtl">
+<label for="su">Meaning in Urdu</label><input id="su" dir="rtl"><label for="se">Meaning in English</label><input id="se"><small class="err" id="e-sm"></small>
+<label for="sd">Dialect or place (for example Abbottabad, Kohat, Peshawar) *</label><input id="sd"><small class="err" id="e-sd"></small>
+<label for="sx">Example sentence (optional)</label><input id="sx">
+<label for="sc">Source: who says it, or which book *</label><input id="sc"><small class="err" id="e-sc"></small>
+<label for="sn">Your name (optional)</label><input id="sn">
+<p><button class="btn" type="submit">Open in email app</button> <button class="tab" id="scopy" type="button">Copy as text</button></p><p class="muted" id="sstatus" role="status"></p><a id="smail" hidden></a></form>
+<h3 style="margin-top:1.5rem">Saved on this device</h3><div class="list" id="mlist"></div></section></main>
+<footer class="site-footer"><div class="wrap"><div><strong class="logo">HINDKO</strong><p>A digital home for the Hindko language. Facts and words come from the sources cited on each page.</p></div><div class="flinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="history.html">History</a><a href="alphabet.html">Alphabet</a><a href="dictionary.html">Dictionary</a><a href="learn.html">Learn</a><a href="vocabulary.html">Vocabulary</a><a href="quiz.html">Quiz</a><a href="library.html">Library</a><a href="audio.html">Audio</a><a href="contact.html">Contact</a><a href="more.html">More</a></div></div><p class="copy">&copy; 2026 HINDKO. Text from Wikipedia is used under CC BY-SA 4.0.</p></footer>
+<button id="totop" class="totop" aria-label="Back to top" hidden>&#8593;</button>
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true"><div class="modal-box"><button class="icon-btn mclose" aria-label="Close">&times;</button><div id="modal-body"></div></div></div>
+<script src="js/main.js"></script><script src="js/more.js"></script></body></html>

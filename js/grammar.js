@@ -10,3 +10,5 @@ boxes.forEach(box=>{const lesson=data.find(x=>x.id==box.dataset.lesson),Q=lesson
 });
 $$(".markdone").forEach(b=>{const id=+b.dataset.lesson,paint=()=>{b.textContent=st().done.includes(id)?"Completed (tap to undo)":"Mark lesson complete"};paint();
  b.onclick=()=>{const s=st();s.done=s.done.includes(id)?s.done.filter(x=>x!==id):[...s.done,id];sv(s);paint()}})})();
+
+(()=>{const b=document.querySelector(".markdone");if(!b)return;const id=b.dataset.lesson,h=document.querySelector(".page-head h1");const a=[...document.querySelectorAll(".pn a")].find(x=>/lesson-/.test(x.getAttribute("href")||""));const slug=location.pathname.split("/").pop().replace(".html","");if(/^lesson-/.test(slug)&&h)try{localStorage.setItem("hindko_last",JSON.stringify({id:id,slug:slug,title:h.textContent}))}catch(e){}})();

@@ -1,0 +1,3 @@
+(async()=>{const s=await loadJSON("sentences.json"),box=$("#sentences");if(!box)return;if(!s){box.innerHTML=LOADERR;return}
+box.innerHTML=s.map(x=>`<article class="card sent"><div class="sentrow"><div><strong class="rw" style="font-family:Newsreader,serif;font-size:1.3rem;color:var(--madder)">${esc(x.roman)}</strong>${x.script?`<div class="ur" style="font-size:1.4rem">${esc(x.script)}</div>`:""}</div>${spkBtn(x.roman,x.audio)}</div>${x.guide?`<p class="muted">≈ ${esc(x.guide)} <small>(approximate reading guide)</small></p>`:""}<p>${esc(x.english)}</p><p class="ur">${esc(x.urdu)}</p><p class="src">Source: <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a></p></article>`).join("");
+box.onclick=e=>{hearClick(e)}})();

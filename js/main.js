@@ -21,3 +21,10 @@ function autoReveal(){$$("main .card:not(.wotd), main .row, main .lcard, main .s
  const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();el.classList.add("in");setTimeout(()=>el.classList.remove("reveal","in"),1000)}},{threshold:.08,rootMargin:"0px 0px -4% 0px"});o.observe(el)});
  $$(".stat b").forEach(b=>{if(!b.dataset.cv){b.dataset.cv=1;cio.observe(b)}})}
 autoReveal();let rt;const mainEl=$("#main")||document.body;new MutationObserver(()=>{clearTimeout(rt);rt=setTimeout(autoReveal,60)}).observe(mainEl,{childList:true,subtree:true});
+/* speaker button: shown only for entries that have a recording by a native speaker */
+const SPKSVG='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+function spkBtn(t,a){return a?`<button type="button" class="spk" data-audio="${esc(a)}" aria-label="Hear ${esc(t)}">${SPKSVG}</button>`:""}
+let hAudio=null;
+function hear(a,btn){if(hAudio){hAudio.pause()}$$(".spk.on").forEach(b=>b.classList.remove("on"));hAudio=new Audio(a);btn&&btn.classList.add("on");hAudio.onended=()=>btn&&btn.classList.remove("on");hAudio.onerror=()=>{btn&&btn.classList.remove("on");openModal("<p>This recording could not be played.</p>")};hAudio.play().catch(()=>{})}
+function hearClick(e){const b=e.target.closest(".spk");if(!b)return false;e.stopPropagation();hear(b.dataset.audio,b);return true}
+document.addEventListener("click",e=>{if(e.target.closest("#modal .spk"))hearClick(e)});

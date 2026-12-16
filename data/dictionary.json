@@ -9,7 +9,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 1,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "thī",
@@ -21,7 +23,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 2,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "māng",
@@ -33,7 +37,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 3,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "hik",
@@ -45,7 +51,9 @@
   "source": "Wikipedia: Kohati",
   "url": "https://en.wikipedia.org/wiki/Kohati",
   "id": 4,
-  "pos": "num"
+  "pos": "num",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "trae",
@@ -57,7 +65,9 @@
   "source": "Wikipedia: Kohati",
   "url": "https://en.wikipedia.org/wiki/Kohati",
   "id": 5,
-  "pos": "num"
+  "pos": "num",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "bāṅ",
@@ -69,7 +79,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 6,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "dukh",
@@ -81,7 +93,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 7,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "shākh",
@@ -93,7 +107,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 8,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "kòṛā",
@@ -105,7 +121,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 9,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "māl",
@@ -117,7 +135,9 @@
   "source": "Wikipedia: Awankari dialect",
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "id": 10,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "kall",
@@ -129,7 +149,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 11,
-  "pos": "adv"
+  "pos": "adv",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "keh",
@@ -141,7 +163,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 12,
-  "pos": "pron"
+  "pos": "pron",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "bāng",
@@ -153,7 +177,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 13,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "kharāb",
@@ -165,7 +191,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 14,
-  "pos": "adj"
+  "pos": "adj",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "bīṛā",
@@ -177,7 +205,9 @@
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 15,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "mul",
@@ -189,7 +219,9 @@
   "source": "Wikipedia: Awankari dialect",
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "id": 16,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "mil",
@@ -201,7 +233,9 @@
   "source": "Wikipedia: Awankari dialect",
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "id": 17,
-  "pos": "verb"
+  "pos": "verb",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "polā",
@@ -213,7 +247,9 @@
   "source": "Wikipedia: Awankari dialect",
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "id": 18,
-  "pos": "adj"
+  "pos": "adj",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "pɔlā",
@@ -225,7 +261,9 @@
   "source": "Wikipedia: Awankari dialect",
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "id": 19,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "mɛl",
@@ -237,7 +275,9 @@
   "source": "Wikipedia: Awankari dialect",
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "id": 20,
-  "pos": "noun"
+  "pos": "noun",
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "pee",
@@ -249,7 +289,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 21
+  "id": 21,
+  "guide": "pē",
+  "audio": null
  },
  {
   "roman": "bol",
@@ -261,7 +303,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 22
+  "id": 22,
+  "guide": "bol",
+  "audio": null
  },
  {
   "roman": "tang",
@@ -273,7 +317,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 23
+  "id": 23,
+  "guide": "tang",
+  "audio": null
  },
  {
   "roman": "thag",
@@ -285,7 +331,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 24
+  "id": 24,
+  "guide": "thag",
+  "audio": null
  },
  {
   "roman": "Tol",
@@ -297,7 +345,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 25
+  "id": 25,
+  "guide": "tol",
+  "audio": null
  },
  {
   "roman": "khun",
@@ -309,7 +359,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 26
+  "id": 26,
+  "guide": "khun",
+  "audio": null
  },
  {
   "roman": "RoR",
@@ -321,7 +373,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 27
+  "id": 27,
+  "guide": "roṛ",
+  "audio": null
  },
  {
   "roman": "chaa",
@@ -333,7 +387,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 28
+  "id": 28,
+  "guide": "chā",
+  "audio": null
  },
  {
   "roman": "Das",
@@ -345,7 +401,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 29
+  "id": 29,
+  "guide": "das",
+  "audio": null
  },
  {
   "roman": "Tur",
@@ -357,7 +415,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 30
+  "id": 30,
+  "guide": "tur",
+  "audio": null
  },
  {
   "roman": "Lang",
@@ -369,7 +429,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 31
+  "id": 31,
+  "guide": "lang",
+  "audio": null
  },
  {
   "roman": "PaR",
@@ -381,7 +443,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 32
+  "id": 32,
+  "guide": "paṛ",
+  "audio": null
  },
  {
   "roman": "SaR",
@@ -393,7 +457,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 33
+  "id": 33,
+  "guide": "saṛ",
+  "audio": null
  },
  {
   "roman": "aakhdaa",
@@ -405,7 +471,9 @@
   "dialect": "Kohati",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 34
+  "id": 34,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "aakhaa",
@@ -417,7 +485,9 @@
   "dialect": "Kohati",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 35
+  "id": 35,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "deexRaa",
@@ -429,7 +499,9 @@
   "dialect": "Abbottabad Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 36
+  "id": 36,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "nighul",
@@ -441,7 +513,9 @@
   "dialect": "Peshawari",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 37
+  "id": 37,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "lix",
@@ -453,7 +527,9 @@
   "dialect": "Hindko of Kashmir",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 38
+  "id": 38,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "dad",
@@ -465,7 +541,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 39
+  "id": 39,
+  "guide": "dad",
+  "audio": null
  },
  {
   "roman": "mak",
@@ -477,7 +555,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 40
+  "id": 40,
+  "guide": "mak",
+  "audio": null
  },
  {
   "roman": "gaar",
@@ -489,7 +569,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 41
+  "id": 41,
+  "guide": "gār",
+  "audio": null
  },
  {
   "roman": "sing",
@@ -501,7 +583,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 42
+  "id": 42,
+  "guide": "sing",
+  "audio": null
  },
  {
   "roman": "chann",
@@ -513,7 +597,9 @@
   "dialect": "Tanoli Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 43
+  "id": 43,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "luk",
@@ -525,7 +611,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 44
+  "id": 44,
+  "guide": "luk",
+  "audio": null
  },
  {
   "roman": "jat",
@@ -537,7 +625,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 45
+  "id": 45,
+  "guide": "jat",
+  "audio": null
  },
  {
   "roman": "nikkaa",
@@ -549,7 +639,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 46
+  "id": 46,
+  "guide": "nikkā",
+  "audio": null
  },
  {
   "roman": "sukkaa",
@@ -561,7 +653,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 47
+  "id": 47,
+  "guide": "sukkā",
+  "audio": null
  },
  {
   "roman": "ghalat",
@@ -573,7 +667,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 48
+  "id": 48,
+  "guide": "ghalat",
+  "audio": null
  },
  {
   "roman": "rakkaR",
@@ -585,7 +681,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 49
+  "id": 49,
+  "guide": "rakkaṛ",
+  "audio": null
  },
  {
   "roman": "taaNaa",
@@ -597,7 +695,9 @@
   "dialect": "Tanoli Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 50
+  "id": 50,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "koṛā",
@@ -609,7 +709,9 @@
   "dialect": "Hazara Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 51
+  "id": 51,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "vád",
@@ -621,7 +723,9 @@
   "dialect": "Southern Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 52
+  "id": 52,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "dhī",
@@ -633,7 +737,9 @@
   "dialect": "Southern Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 53
+  "id": 53,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "kóṛā",
@@ -645,7 +751,9 @@
   "dialect": "Hazara Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 54
+  "id": 54,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "yaa",
@@ -657,7 +765,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 55
+  "id": 55,
+  "guide": "yā",
+  "audio": null
  },
  {
   "roman": "zaat",
@@ -669,7 +779,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 56
+  "id": 56,
+  "guide": "zāt",
+  "audio": null
  },
  {
   "roman": "khat",
@@ -681,7 +793,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 57
+  "id": 57,
+  "guide": "khat",
+  "audio": null
  },
  {
   "roman": "thaal",
@@ -693,7 +807,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 58
+  "id": 58,
+  "guide": "thāl",
+  "audio": null
  },
  {
   "roman": "haq",
@@ -705,7 +821,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 59
+  "id": 59,
+  "guide": "haq",
+  "audio": null
  },
  {
   "roman": "vaarī",
@@ -717,7 +835,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 60
+  "id": 60,
+  "guide": "vārī",
+  "audio": null
  },
  {
   "roman": "foTgii",
@@ -729,7 +849,9 @@
   "dialect": "Hindko (Akhtar et al. wordlist)",
   "source": "Akhtar et al. (2011), Language in India",
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
-  "id": 61
+  "id": 61,
+  "guide": "foṭgī",
+  "audio": null
  },
  {
   "roman": "chipp",
@@ -741,7 +863,9 @@
   "dialect": "Tanoli Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 62
+  "id": 62,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "bairā",
@@ -753,7 +877,9 @@
   "dialect": "Tanoli Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 63
+  "id": 63,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "kūṛā",
@@ -765,7 +891,9 @@
   "dialect": "Tanoli Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 64
+  "id": 64,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "lakhat",
@@ -777,7 +905,9 @@
   "dialect": "Tanoli Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 65
+  "id": 65,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "māṇ",
@@ -789,7 +919,9 @@
   "dialect": "Tanoli Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 66
+  "id": 66,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "rāh",
@@ -801,7 +933,9 @@
   "dialect": "Tanoli Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 67
+  "id": 67,
+  "guide": "",
+  "audio": null
  },
  {
   "roman": "kāṅg",
@@ -813,6 +947,1226 @@
   "dialect": "Tanoli Hindko",
   "source": "Wikipedia: Hindko",
   "url": "https://en.wikipedia.org/wiki/Hindko",
-  "id": 68
+  "id": 68,
+  "guide": "",
+  "audio": null
+ },
+ {
+  "roman": "bā",
+  "ipa": "/bɑː/",
+  "english": "animal disease",
+  "urdu": "جانور کی بیماری",
+  "category": "Body and health",
+  "pos": "noun",
+  "dialect": "Azad Kashmir Hindko",
+  "source": "Wikipedia: Hindko",
+  "url": "https://en.wikipedia.org/wiki/Hindko",
+  "guide": "",
+  "audio": null,
+  "id": 69
+ },
+ {
+  "roman": "toke",
+  "ipa": "/toːkeː/",
+  "english": "meat cutters",
+  "urdu": "گوشت کاٹنے والے",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Azad Kashmir Hindko",
+  "source": "Wikipedia: Hindko",
+  "url": "https://en.wikipedia.org/wiki/Hindko",
+  "guide": "",
+  "audio": null,
+  "id": 70
+ },
+ {
+  "roman": "dõn",
+  "ipa": "/dõːn/",
+  "english": "washing",
+  "urdu": "دھونا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Tanawal and Kashmir Hindko",
+  "source": "Wikipedia: Hindko",
+  "url": "https://en.wikipedia.org/wiki/Hindko",
+  "guide": "",
+  "audio": null,
+  "id": 71
+ },
+ {
+  "roman": "bẽn",
+  "ipa": "/bẽːn/",
+  "english": "crying",
+  "urdu": "رونا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Tanawal and Kashmir Hindko",
+  "source": "Wikipedia: Hindko",
+  "url": "https://en.wikipedia.org/wiki/Hindko",
+  "guide": "",
+  "audio": null,
+  "id": 72
+ },
+ {
+  "roman": "khiḍā",
+  "ipa": "/kʰɪɖɑː/",
+  "english": "make one play",
+  "urdu": "کھلوانا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 73
+ },
+ {
+  "roman": "khiṇḍā",
+  "ipa": "/kʰɪ̃ɖɑ/",
+  "english": "scatter",
+  "urdu": "بکھیرنا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 74
+ },
+ {
+  "roman": "gaḍ",
+  "ipa": "/ɡəɖ/",
+  "english": "mixing",
+  "urdu": "ملاوٹ",
+  "category": "Actions",
+  "pos": "noun",
+  "dialect": "Abbottabad Hindko",
+  "source": "Wikipedia: Hindko",
+  "url": "https://en.wikipedia.org/wiki/Hindko",
+  "guide": "",
+  "audio": null,
+  "id": 75
+ },
+ {
+  "roman": "gaṇḍ",
+  "ipa": "/ɡə̃́ɖ/",
+  "english": "knot",
+  "urdu": "گانٹھ",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Abbottabad Hindko",
+  "source": "Wikipedia: Hindko",
+  "url": "https://en.wikipedia.org/wiki/Hindko",
+  "guide": "",
+  "audio": null,
+  "id": 76
+ },
+ {
+  "roman": "vatāī",
+  "ipa": "/vəˈtˀɑ̂ːiː/",
+  "english": "congratulations",
+  "urdu": "مبارک باد",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Peshawari",
+  "source": "Wikipedia: Hindko",
+  "url": "https://en.wikipedia.org/wiki/Hindko",
+  "guide": "",
+  "audio": null,
+  "id": 77
+ },
+ {
+  "roman": "mel",
+  "ipa": "/mel/",
+  "english": "marriage, guests",
+  "urdu": "شادی، مہمان",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 78
+ },
+ {
+  "roman": "mūl",
+  "ipa": "/mul/",
+  "english": "principal (sum)",
+  "urdu": "اصل رقم",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 79
+ },
+ {
+  "roman": "mal",
+  "ipa": "/mʌl/",
+  "english": "rub",
+  "urdu": "ملنا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 80
+ },
+ {
+  "roman": "lū",
+  "ipa": "/lu/",
+  "english": "a type of hot wind",
+  "urdu": "لو (گرم ہوا)",
+  "category": "Nature and animals",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 81
+ },
+ {
+  "roman": "lū̃",
+  "ipa": "/lũ/",
+  "english": "hair",
+  "urdu": "بال",
+  "category": "Body and health",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 82
+ },
+ {
+  "roman": "khāṇ",
+  "ipa": "/kʰɑ̃ɳ/",
+  "english": "mine",
+  "urdu": "میرا",
+  "category": "Everyday life",
+  "pos": "pron",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 83
+ },
+ {
+  "roman": "bimār",
+  "ipa": "/bɪmɑr/",
+  "english": "ill",
+  "urdu": "بیمار",
+  "category": "Describing words",
+  "pos": "adj",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 84
+ },
+ {
+  "roman": "sonā̃",
+  "ipa": "/sonɑ̃/",
+  "english": "gold",
+  "urdu": "سونا",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 85
+ },
+ {
+  "roman": "mā̂l",
+  "ipa": "/mɑ̂l/",
+  "english": "rope",
+  "urdu": "رسی",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 86
+ },
+ {
+  "roman": "bhā̂",
+  "ipa": "/bʱɑ̂/",
+  "english": "fire",
+  "urdu": "آگ",
+  "category": "Nature and animals",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 87
+ },
+ {
+  "roman": "guṭṭhī",
+  "ipa": "/ɡʊtthi/",
+  "english": "pocket",
+  "urdu": "جیب",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 88
+ },
+ {
+  "roman": "nikhtā",
+  "ipa": "/nɪxtɑ/",
+  "english": "came out",
+  "urdu": "نکلا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 89
+ },
+ {
+  "roman": "roghun",
+  "ipa": "/roɣʊn/",
+  "english": "paint",
+  "urdu": "روغن (رنگ)",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 90
+ },
+ {
+  "roman": "shikāru",
+  "ipa": "/ɕɪkɑru/",
+  "english": "hunter",
+  "urdu": "شکاری",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 91
+ },
+ {
+  "roman": "kāṇā",
+  "ipa": "/kɑɳɑ/",
+  "english": "one-eyed",
+  "urdu": "کانا",
+  "category": "Describing words",
+  "pos": "adj",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 92
+ },
+ {
+  "roman": "bhaiṇ",
+  "ipa": "/bʱɛɳ/",
+  "english": "sister",
+  "urdu": "بہن",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 93
+ },
+ {
+  "roman": "ḍiṅgā",
+  "ipa": "/ɖɪŋɡɑ/",
+  "english": "curved",
+  "urdu": "ٹیڑھا",
+  "category": "Describing words",
+  "pos": "adj",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 94
+ },
+ {
+  "roman": "māḷī",
+  "ipa": "/mɑɭi/",
+  "english": "gardener",
+  "urdu": "مالی",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 95
+ },
+ {
+  "roman": "kuṛ",
+  "ipa": "/kuɽ/",
+  "english": "lie",
+  "urdu": "جھوٹ",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 96
+ },
+ {
+  "roman": "dūr",
+  "ipa": "/dur/",
+  "english": "distant",
+  "urdu": "دور",
+  "category": "Describing words",
+  "pos": "adj",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 97
+ },
+ {
+  "roman": "zumerāt",
+  "ipa": "/zʊmerɑt/",
+  "english": "Thursday",
+  "urdu": "جمعرات",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 98
+ },
+ {
+  "roman": "dhāvuṇ",
+  "ipa": "/ɖʱɑʋʊɳ/",
+  "english": "to bathe",
+  "urdu": "نہانا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 99
+ },
+ {
+  "roman": "kattʰe",
+  "ipa": "/kʌttʰe/",
+  "english": "where?",
+  "urdu": "کہاں",
+  "category": "Everyday life",
+  "pos": "adv",
+  "dialect": "Awankari",
+  "source": "Wikipedia: Awankari dialect (after Bahri 1963)",
+  "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
+  "guide": "",
+  "audio": null,
+  "id": 100
+ },
+ {
+  "roman": "NaTedar",
+  "ipa": "",
+  "english": "relative",
+  "urdu": "رشتہ دار",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "naṭedar",
+  "audio": null,
+  "id": 101
+ },
+ {
+  "roman": "Garandar",
+  "ipa": "",
+  "english": "village mate",
+  "urdu": "گاؤں کا ساتھی",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "garandar",
+  "audio": null,
+  "id": 102
+ },
+ {
+  "roman": "TiaRdar",
+  "ipa": "",
+  "english": "daily-wage labourer",
+  "urdu": "دیہاڑی دار مزدور",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "tiaṛdar",
+  "audio": null,
+  "id": 103
+ },
+ {
+  "roman": "Bozdaar",
+  "ipa": "",
+  "english": "person who is not fasting",
+  "urdu": "بے روزہ شخص",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "bozdār",
+  "audio": null,
+  "id": 104
+ },
+ {
+  "roman": "nenda",
+  "ipa": "",
+  "english": "boy",
+  "urdu": "لڑکا",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "nenda",
+  "audio": null,
+  "id": 105
+ },
+ {
+  "roman": "korii",
+  "ipa": "",
+  "english": "girl",
+  "urdu": "لڑکی",
+  "category": "People",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "korī",
+  "audio": null,
+  "id": 106
+ },
+ {
+  "roman": "kokaraan",
+  "ipa": "",
+  "english": "chickens",
+  "urdu": "مرغیاں",
+  "category": "Nature and animals",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "kokarān",
+  "audio": null,
+  "id": 107
+ },
+ {
+  "roman": "barfoo",
+  "ipa": "",
+  "english": "snow",
+  "urdu": "برف",
+  "category": "Nature and animals",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "barfoo",
+  "audio": null,
+  "id": 108
+ },
+ {
+  "roman": "chikhii",
+  "ipa": "",
+  "english": "last breath",
+  "urdu": "آخری سانس",
+  "category": "Body and health",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "chikhī",
+  "audio": null,
+  "id": 109
+ },
+ {
+  "roman": "Dam",
+  "ipa": "",
+  "english": "sound of a beaten drum or instrument",
+  "urdu": "ڈھول یا ساز کی آواز",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "dam",
+  "audio": null,
+  "id": 110
+ },
+ {
+  "roman": "Damkar",
+  "ipa": "",
+  "english": "loud noise (continuous drum-beating)",
+  "urdu": "زور کا شور",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "damkar",
+  "audio": null,
+  "id": 111
+ },
+ {
+  "roman": "ShaRapkar",
+  "ipa": "",
+  "english": "eating noise",
+  "urdu": "کھانے کی آواز",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "shaṛapkar",
+  "audio": null,
+  "id": 112
+ },
+ {
+  "roman": "GaRRapkar",
+  "ipa": "",
+  "english": "drinking noise",
+  "urdu": "پینے کی آواز",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "gaṛṛapkar",
+  "audio": null,
+  "id": 113
+ },
+ {
+  "roman": "patkar",
+  "ipa": "",
+  "english": "strong beating",
+  "urdu": "زور کی مار",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "patkar",
+  "audio": null,
+  "id": 114
+ },
+ {
+  "roman": "GaRRalkar",
+  "ipa": "",
+  "english": "sudden loud sound",
+  "urdu": "اچانک زور کی آواز",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "gaṛṛalkar",
+  "audio": null,
+  "id": 115
+ },
+ {
+  "roman": "KhaRalkar",
+  "ipa": "",
+  "english": "sound made by pots",
+  "urdu": "برتنوں کی کھڑکھڑاہٹ",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "khaṛalkar",
+  "audio": null,
+  "id": 116
+ },
+ {
+  "roman": "Thalkar",
+  "ipa": "",
+  "english": "sound of knocking",
+  "urdu": "دستک کی آواز",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "thalkar",
+  "audio": null,
+  "id": 117
+ },
+ {
+  "roman": "PaTrii",
+  "ipa": "",
+  "english": "a piece of tin",
+  "urdu": "ٹین کا ٹکڑا",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "paṭrī",
+  "audio": null,
+  "id": 118
+ },
+ {
+  "roman": "PaTraa",
+  "ipa": "",
+  "english": "a bigger piece of tin",
+  "urdu": "ٹین کا بڑا ٹکڑا",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "paṭrā",
+  "audio": null,
+  "id": 119
+ },
+ {
+  "roman": "SuTeR",
+  "ipa": "",
+  "english": "measuring rope",
+  "urdu": "ناپنے کی رسی",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "suṭeṛ",
+  "audio": null,
+  "id": 120
+ },
+ {
+  "roman": "SuTrii",
+  "ipa": "",
+  "english": "a piece of rope",
+  "urdu": "رسی کا ٹکڑا",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "suṭrī",
+  "audio": null,
+  "id": 121
+ },
+ {
+  "roman": "SuTraa",
+  "ipa": "",
+  "english": "a big rope",
+  "urdu": "موٹی رسی",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "suṭrā",
+  "audio": null,
+  "id": 122
+ },
+ {
+  "roman": "LaRii",
+  "ipa": "",
+  "english": "house (a bungalow)",
+  "urdu": "گھر (کوٹھی)",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "laṛī",
+  "audio": null,
+  "id": 123
+ },
+ {
+  "roman": "kara",
+  "ipa": "",
+  "english": "house",
+  "urdu": "گھر",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "kara",
+  "audio": null,
+  "id": 124
+ },
+ {
+  "roman": "Garan",
+  "ipa": "",
+  "english": "village",
+  "urdu": "گاؤں",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "garan",
+  "audio": null,
+  "id": 125
+ },
+ {
+  "roman": "Chajaa",
+  "ipa": "",
+  "english": "outer edge of the roof",
+  "urdu": "چھت کا کنارہ",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "chajā",
+  "audio": null,
+  "id": 126
+ },
+ {
+  "roman": "Dalaa",
+  "ipa": "",
+  "english": "a big piece of wood",
+  "urdu": "لکڑی کا بڑا ٹکڑا",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "dalā",
+  "audio": null,
+  "id": 127
+ },
+ {
+  "roman": "Balaa",
+  "ipa": "",
+  "english": "a refined piece of wood",
+  "urdu": "تراشی ہوئی لکڑی",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "balā",
+  "audio": null,
+  "id": 128
+ },
+ {
+  "roman": "KaRaa",
+  "ipa": "",
+  "english": "wood stall",
+  "urdu": "لکڑی کا اڈا",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "kaṛā",
+  "audio": null,
+  "id": 129
+ },
+ {
+  "roman": "PonRaa",
+  "ipa": "",
+  "english": "wooden filter",
+  "urdu": "لکڑی کا چھاننا",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "ponṛā",
+  "audio": null,
+  "id": 130
+ },
+ {
+  "roman": "LenRii",
+  "ipa": "",
+  "english": "small slide",
+  "urdu": "چھوٹی پھسلن",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "lenṛī",
+  "audio": null,
+  "id": 131
+ },
+ {
+  "roman": "GaRRangii",
+  "ipa": "",
+  "english": "small hole",
+  "urdu": "چھوٹا سوراخ",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "gaṛṛangī",
+  "audio": null,
+  "id": 132
+ },
+ {
+  "roman": "GaRRangaa",
+  "ipa": "",
+  "english": "big hole",
+  "urdu": "بڑا سوراخ",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "gaṛṛangā",
+  "audio": null,
+  "id": 133
+ },
+ {
+  "roman": "bar",
+  "ipa": "",
+  "english": "door",
+  "urdu": "دروازہ",
+  "category": "Everyday life",
+  "pos": "noun",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "bar",
+  "audio": null,
+  "id": 134
+ },
+ {
+  "roman": "ratein",
+  "ipa": "",
+  "english": "last night",
+  "urdu": "گزشتہ رات",
+  "category": "Everyday life",
+  "pos": "adv",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "ratein",
+  "audio": null,
+  "id": 135
+ },
+ {
+  "roman": "aj kal",
+  "ipa": "",
+  "english": "these days",
+  "urdu": "آج کل",
+  "category": "Everyday life",
+  "pos": "adv",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "aj kal",
+  "audio": null,
+  "id": 136
+ },
+ {
+  "roman": "changa",
+  "ipa": "",
+  "english": "good",
+  "urdu": "اچھا",
+  "category": "Describing words",
+  "pos": "adj",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "changa",
+  "audio": null,
+  "id": 137
+ },
+ {
+  "roman": "tiar",
+  "ipa": "",
+  "english": "ready",
+  "urdu": "تیار",
+  "category": "Describing words",
+  "pos": "adj",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "tiar",
+  "audio": null,
+  "id": 138
+ },
+ {
+  "roman": "dy",
+  "ipa": "",
+  "english": "give",
+  "urdu": "دو",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "dy",
+  "audio": null,
+  "id": 139
+ },
+ {
+  "roman": "dekhya",
+  "ipa": "",
+  "english": "saw",
+  "urdu": "دیکھا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "dekhya",
+  "audio": null,
+  "id": 140
+ },
+ {
+  "roman": "mileya",
+  "ipa": "",
+  "english": "met",
+  "urdu": "ملا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "mileya",
+  "audio": null,
+  "id": 141
+ },
+ {
+  "roman": "sunReya",
+  "ipa": "",
+  "english": "heard",
+  "urdu": "سنا",
+  "category": "Actions",
+  "pos": "verb",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "sunṛeya",
+  "audio": null,
+  "id": 142
+ },
+ {
+  "roman": "mein",
+  "ipa": "",
+  "english": "I",
+  "urdu": "میں",
+  "category": "Small words",
+  "pos": "pron",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "mein",
+  "audio": null,
+  "id": 143
+ },
+ {
+  "roman": "moko",
+  "ipa": "",
+  "english": "to me",
+  "urdu": "مجھے",
+  "category": "Small words",
+  "pos": "pron",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "moko",
+  "audio": null,
+  "id": 144
+ },
+ {
+  "roman": "maRa",
+  "ipa": "",
+  "english": "my (masculine)",
+  "urdu": "میرا",
+  "category": "Small words",
+  "pos": "pron",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "maṛa",
+  "audio": null,
+  "id": 145
+ },
+ {
+  "roman": "maRii",
+  "ipa": "",
+  "english": "my (feminine)",
+  "urdu": "میری",
+  "category": "Small words",
+  "pos": "pron",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "maṛī",
+  "audio": null,
+  "id": 146
+ },
+ {
+  "roman": "oh",
+  "ipa": "",
+  "english": "he, that",
+  "urdu": "وہ",
+  "category": "Small words",
+  "pos": "pron",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "oh",
+  "audio": null,
+  "id": 147
+ },
+ {
+  "roman": "us",
+  "ipa": "",
+  "english": "he (before sunR)",
+  "urdu": "اس",
+  "category": "Small words",
+  "pos": "pron",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "us",
+  "audio": null,
+  "id": 148
+ },
+ {
+  "roman": "ak",
+  "ipa": "",
+  "english": "one, a",
+  "urdu": "ایک",
+  "category": "Small words",
+  "pos": "num",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "ak",
+  "audio": null,
+  "id": 149
+ },
+ {
+  "roman": "kutha",
+  "ipa": "",
+  "english": "where",
+  "urdu": "کہاں",
+  "category": "Small words",
+  "pos": "adv",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "kutha",
+  "audio": null,
+  "id": 150
+ },
+ {
+  "roman": "nii",
+  "ipa": "",
+  "english": "not",
+  "urdu": "نہیں",
+  "category": "Small words",
+  "pos": "adv",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "nī",
+  "audio": null,
+  "id": 151
+ },
+ {
+  "roman": "ko",
+  "ipa": "",
+  "english": "to",
+  "urdu": "کو",
+  "category": "Small words",
+  "pos": "post",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "ko",
+  "audio": null,
+  "id": 152
+ },
+ {
+  "roman": "da",
+  "ipa": "",
+  "english": "of",
+  "urdu": "کا",
+  "category": "Small words",
+  "pos": "post",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "da",
+  "audio": null,
+  "id": 153
+ },
+ {
+  "roman": "bich",
+  "ipa": "",
+  "english": "in",
+  "urdu": "میں",
+  "category": "Small words",
+  "pos": "post",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "bich",
+  "audio": null,
+  "id": 154
+ },
+ {
+  "roman": "utaa",
+  "ipa": "",
+  "english": "on",
+  "urdu": "پر",
+  "category": "Small words",
+  "pos": "post",
+  "dialect": "Neelum Hindko",
+  "source": "Mir, Rashid & Khan (2017), “Nominal Suffixation in Hindko”, Erevna 1(2)",
+  "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
+  "guide": "utā",
+  "audio": null,
+  "id": 155
  }
 ]

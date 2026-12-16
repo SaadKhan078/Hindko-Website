@@ -23,3 +23,12 @@ Pages: history.html, origins.html, tribes.html, dialects.html, timeline.html. Da
 
 ## Geographic distribution
 geography.html with data/regions.json (district shares, speakers, dialects, sources and methodology). Percentages come only from published census figures; anything else is marked Unknown. To add a district, add an entry with its source and status (census, derived or unknown).
+
+## Pronunciation and audio
+Each dictionary entry shows sourced IPA, or an approximate reading guide (marked ≈) where no IPA was found. To add a recording, put the file in assets/audio and set the entry's `audio` field in data/dictionary.json (or data/sentences.json, data/media.json). A play button then appears. Only add recordings you have permission to publish.
+
+## Speaker buttons and videos
+Speaker buttons play data/*.json `audio` files if present, otherwise an approximate browser voice (Web Speech API; not a native Hindko voice). Videos are listed in data/media.json with several `sources` tried in order, and play inside the Audio page.
+
+## Word Trainer and everyday sentences
+trainer.html: flashcards and a word quiz built from data/dictionary.json (progress is saved in the browser). data/sentences.json items with group "Everyday" appear in the "Everyday sentences" section of more.html. Neelum Hindko entries come from Mir, Rashid & Khan (2017).

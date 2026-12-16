@@ -50,6 +50,28 @@
     ],
     "answer": 2,
     "explain": "gal (talk), plural gallan."
+   },
+   {
+    "q": "In Neelum Hindko, “kara” means:",
+    "options": [
+     "house",
+     "door",
+     "snow",
+     "boy"
+    ],
+    "answer": 0,
+    "explain": "kara = house, as in “maRy kara gaa” (in front of my house)."
+   },
+   {
+    "q": "“nenda” means:",
+    "options": [
+     "relative",
+     "boy",
+     "girl",
+     "village"
+    ],
+    "answer": 1,
+    "explain": "nenda = boy."
    }
   ]
  },
@@ -58,7 +80,7 @@
   "slug": "lesson-02-pronouns",
   "title": "Pronouns",
   "level": "Beginner",
-  "status": "Needs research",
+  "status": "Partly verified",
   "summary": "Words that stand in for nouns.",
   "practice": [
    {
@@ -104,6 +126,28 @@
     ],
     "answer": 3,
     "explain": "A pronoun stands in for a noun."
+   },
+   {
+    "q": "“moko” means:",
+    "options": [
+     "my",
+     "to me",
+     "I",
+     "where"
+    ],
+    "answer": 1,
+    "explain": "moko ak Patrii dy = give me a piece of tin."
+   },
+   {
+    "q": "Which word means “I” in the Neelum examples?",
+    "options": [
+     "maRii",
+     "us",
+     "mein",
+     "oh"
+    ],
+    "answer": 2,
+    "explain": "Mein ak bozdar dekhya = I saw …"
    }
   ]
  },
@@ -212,6 +256,28 @@
     ],
     "answer": 1,
     "explain": "ghalat = wrong."
+   },
+   {
+    "q": "“changa” means:",
+    "options": [
+     "good",
+     "ready",
+     "young",
+     "dry"
+    ],
+    "answer": 0,
+    "explain": "changa = good."
+   },
+   {
+    "q": "“tiar” means:",
+    "options": [
+     "wrong",
+     "dry",
+     "far",
+     "ready"
+    ],
+    "answer": 3,
+    "explain": "maRii laRii tiar ha = my house is ready."
    }
   ]
  },
@@ -320,6 +386,28 @@
     ],
     "answer": 1,
     "explain": "In English: to Nadeem."
+   },
+   {
+    "q": "“bich” in “Graan bich” means:",
+    "options": [
+     "on",
+     "in",
+     "to",
+     "of"
+    ],
+    "answer": 1,
+    "explain": "Graan bich = in the village."
+   },
+   {
+    "q": "Which word means “of”?",
+    "options": [
+     "da",
+     "ko",
+     "utaa",
+     "bich"
+    ],
+    "answer": 0,
+    "explain": "Kara da Chaja = the edge of the roof of the house."
    }
   ]
  },
@@ -644,6 +732,28 @@
     ],
     "answer": 1,
     "explain": "The source shows agreement with the object."
+   },
+   {
+    "q": "“dekhya” (in Mein ak bozdar dekhya) is:",
+    "options": [
+     "a command",
+     "future",
+     "past (saw)",
+     "a plural noun"
+    ],
+    "answer": 2,
+    "explain": "dekhya = saw."
+   },
+   {
+    "q": "“kardaa hy” shows:",
+    "options": [
+     "the future",
+     "something happening now",
+     "the past",
+     "a question"
+    ],
+    "answer": 1,
+    "explain": "bar koi thalkar kardaa hy = someone is knocking."
    }
   ]
  },
@@ -814,7 +924,7 @@
   "slug": "lesson-16-positive-negative-and-interrogative-sentences",
   "title": "Positive, Negative and Interrogative Sentences",
   "level": "Intermediate",
-  "status": "Needs research",
+  "status": "Partly verified",
   "summary": "Statements, “no” sentences and questions.",
   "practice": [
    {
@@ -860,6 +970,28 @@
     ],
     "answer": 0,
     "explain": "It states a fact."
+   },
+   {
+    "q": "Which word means “not” in “moko damkar changa nii lagdaa”?",
+    "options": [
+     "kutha",
+     "changa",
+     "nii",
+     "moko"
+    ],
+    "answer": 2,
+    "explain": "nii = not."
+   },
+   {
+    "q": "Which word means “where?”",
+    "options": [
+     "mein",
+     "da",
+     "ak",
+     "kutha"
+    ],
+    "answer": 3,
+    "explain": "maRii sutrii kutha hy = where is my rope?"
    }
   ]
  },
@@ -1130,6 +1262,28 @@
     ],
     "answer": 2,
     "explain": "That is the type."
+   },
+   {
+    "q": "“kutha” means:",
+    "options": [
+     "who",
+     "what",
+     "where",
+     "how"
+    ],
+    "answer": 2,
+    "explain": "kutha = where."
+   },
+   {
+    "q": "Which word means “what”?",
+    "options": [
+     "nii",
+     "ke",
+     "kutha",
+     "mein"
+    ],
+    "answer": 1,
+    "explain": "ke = what."
    }
   ]
  },
@@ -1184,6 +1338,28 @@
     ],
     "answer": 0,
     "explain": "It builds words."
+   },
+   {
+    "q": "Which suffix often makes a word mean “small” (LenR → LenRii)?",
+    "options": [
+     "-an",
+     "-ii",
+     "-dar",
+     "-kar"
+    ],
+    "answer": 1,
+    "explain": "LenRii = small slide."
+   },
+   {
+    "q": "Which suffix makes person nouns like NaTedar?",
+    "options": [
+     "-kar",
+     "-ii",
+     "-dar",
+     "-sii"
+    ],
+    "answer": 2,
+    "explain": "NaTe + -dar = relative."
    }
   ]
  },

@@ -121,3 +121,12 @@ table.t{width:100%;border-collapse:collapse;font-size:.92rem}table.t td,table.t 
 .dt{margin-top:.8rem;font-size:.85rem}.dt summary{cursor:pointer;color:var(--madder);font-weight:600}.donut{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}.donut svg{width:170px;flex:none}.donut ul{list-style:none;padding:0;margin:0;font-size:.9rem}.donut li{margin:.25rem 0}.donut li i{display:inline-block;width:13px;height:13px;margin-right:.5rem;border:1.5px solid var(--ink);vertical-align:-2px}
 .dn{font:700 24px Newsreader,serif;fill:#8f2d1c}.ds{font:500 11px "DM Sans",sans-serif;fill:#5f584b}
 @media(max-width:900px){.mapwrap{grid-template-columns:1fr}.mapinfo{position:static}.br{grid-template-columns:minmax(70px,34%) 1fr auto}.mk .ml{font-size:19px}}
+.soundkey{margin-top:1.2rem}.soundkey summary{cursor:pointer;font-weight:600;color:var(--madder)}.row .play{margin-left:.5rem;width:34px;height:34px;border:2px solid var(--ink);background:var(--card);cursor:pointer}.sent p{margin:.3rem 0}
+.rside{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}
+.spk{width:40px;height:40px;flex:none;display:inline-grid;place-items:center;border:2px solid var(--ink);background:var(--card);color:var(--madder);cursor:pointer;padding:0;vertical-align:middle}
+.spk:hover{background:var(--madder);color:#fff}.spk.on{background:var(--madder);color:#fff;animation:pulse 1s infinite}@keyframes pulse{50%{box-shadow:0 0 0 6px #8f2d1c33}}
+.sentrow{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
+.vframe{position:relative;aspect-ratio:16/9;border:2px solid var(--ink);background:#000}.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+form select,.card select{width:100%;padding:.9rem 1.1rem;border:2px solid var(--ink);border-radius:0;font:inherit;background:var(--card)}
+.fcard{text-align:center;min-height:230px;display:grid;place-content:center;gap:.4rem;cursor:pointer}.fbtns{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+main select{width:100%;padding:.9rem 1.1rem;border:2px solid var(--ink);border-radius:0;font:inherit;background:var(--card)}
