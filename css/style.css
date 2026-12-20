@@ -130,3 +130,4 @@ table.t{width:100%;border-collapse:collapse;font-size:.92rem}table.t td,table.t 
 form select,.card select{width:100%;padding:.9rem 1.1rem;border:2px solid var(--ink);border-radius:0;font:inherit;background:var(--card)}
 .fcard{text-align:center;min-height:230px;display:grid;place-content:center;gap:.4rem;cursor:pointer}.fbtns{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
 main select{width:100%;padding:.9rem 1.1rem;border:2px solid var(--ink);border-radius:0;font:inherit;background:var(--card)}
+.wordlist{list-style:none;padding:0;columns:2;column-gap:2rem}.wordlist li{break-inside:avoid;margin:.35rem 0}@media(max-width:560px){.wordlist{columns:1}}

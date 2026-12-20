@@ -11,7 +11,8 @@
   "id": 1,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-chor"
  },
  {
   "roman": "thī",
@@ -25,7 +26,8 @@
   "id": 2,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-thi"
  },
  {
   "roman": "māng",
@@ -39,7 +41,8 @@
   "id": 3,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-mang"
  },
  {
   "roman": "hik",
@@ -53,7 +56,8 @@
   "id": 4,
   "pos": "num",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-hik"
  },
  {
   "roman": "trae",
@@ -67,7 +71,8 @@
   "id": 5,
   "pos": "num",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-trae"
  },
  {
   "roman": "bāṅ",
@@ -81,7 +86,8 @@
   "id": 6,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-ban"
  },
  {
   "roman": "dukh",
@@ -95,7 +101,8 @@
   "id": 7,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-dukh"
  },
  {
   "roman": "shākh",
@@ -109,7 +116,8 @@
   "id": 8,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-shakh"
  },
  {
   "roman": "kòṛā",
@@ -123,7 +131,8 @@
   "id": 9,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-kora"
  },
  {
   "roman": "māl",
@@ -137,7 +146,8 @@
   "id": 10,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-mal"
  },
  {
   "roman": "kall",
@@ -151,7 +161,8 @@
   "id": 11,
   "pos": "adv",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-kall"
  },
  {
   "roman": "keh",
@@ -165,7 +176,8 @@
   "id": 12,
   "pos": "pron",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-keh"
  },
  {
   "roman": "bāng",
@@ -179,7 +191,8 @@
   "id": 13,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-bang"
  },
  {
   "roman": "kharāb",
@@ -193,7 +206,8 @@
   "id": 14,
   "pos": "adj",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-kharab"
  },
  {
   "roman": "bīṛā",
@@ -207,7 +221,8 @@
   "id": 15,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-bira"
  },
  {
   "roman": "mul",
@@ -221,7 +236,8 @@
   "id": 16,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-mul"
  },
  {
   "roman": "mil",
@@ -235,7 +251,8 @@
   "id": 17,
   "pos": "verb",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-mil"
  },
  {
   "roman": "polā",
@@ -249,7 +266,8 @@
   "id": 18,
   "pos": "adj",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-pola"
  },
  {
   "roman": "pɔlā",
@@ -263,7 +281,8 @@
   "id": 19,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-pola-2"
  },
  {
   "roman": "mɛl",
@@ -277,7 +296,8 @@
   "id": 20,
   "pos": "noun",
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-mel"
  },
  {
   "roman": "pee",
@@ -291,7 +311,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 21,
   "guide": "pē",
-  "audio": null
+  "audio": null,
+  "slug": "word-pee"
  },
  {
   "roman": "bol",
@@ -305,7 +326,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 22,
   "guide": "bol",
-  "audio": null
+  "audio": null,
+  "slug": "word-bol"
  },
  {
   "roman": "tang",
@@ -319,7 +341,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 23,
   "guide": "tang",
-  "audio": null
+  "audio": null,
+  "slug": "word-tang"
  },
  {
   "roman": "thag",
@@ -333,7 +356,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 24,
   "guide": "thag",
-  "audio": null
+  "audio": null,
+  "slug": "word-thag"
  },
  {
   "roman": "Tol",
@@ -347,7 +371,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 25,
   "guide": "tol",
-  "audio": null
+  "audio": null,
+  "slug": "word-tol"
  },
  {
   "roman": "khun",
@@ -361,7 +386,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 26,
   "guide": "khun",
-  "audio": null
+  "audio": null,
+  "slug": "word-khun"
  },
  {
   "roman": "RoR",
@@ -375,7 +401,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 27,
   "guide": "roṛ",
-  "audio": null
+  "audio": null,
+  "slug": "word-ror"
  },
  {
   "roman": "chaa",
@@ -389,7 +416,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 28,
   "guide": "chā",
-  "audio": null
+  "audio": null,
+  "slug": "word-chaa"
  },
  {
   "roman": "Das",
@@ -403,7 +431,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 29,
   "guide": "das",
-  "audio": null
+  "audio": null,
+  "slug": "word-das"
  },
  {
   "roman": "Tur",
@@ -417,7 +446,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 30,
   "guide": "tur",
-  "audio": null
+  "audio": null,
+  "slug": "word-tur"
  },
  {
   "roman": "Lang",
@@ -431,7 +461,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 31,
   "guide": "lang",
-  "audio": null
+  "audio": null,
+  "slug": "word-lang"
  },
  {
   "roman": "PaR",
@@ -445,7 +476,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 32,
   "guide": "paṛ",
-  "audio": null
+  "audio": null,
+  "slug": "word-par"
  },
  {
   "roman": "SaR",
@@ -459,7 +491,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 33,
   "guide": "saṛ",
-  "audio": null
+  "audio": null,
+  "slug": "word-sar"
  },
  {
   "roman": "aakhdaa",
@@ -473,7 +506,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 34,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-aakhdaa"
  },
  {
   "roman": "aakhaa",
@@ -487,7 +521,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 35,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-aakhaa"
  },
  {
   "roman": "deexRaa",
@@ -501,7 +536,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 36,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-deexraa"
  },
  {
   "roman": "nighul",
@@ -515,7 +551,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 37,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-nighul"
  },
  {
   "roman": "lix",
@@ -529,7 +566,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 38,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-lix"
  },
  {
   "roman": "dad",
@@ -543,7 +581,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 39,
   "guide": "dad",
-  "audio": null
+  "audio": null,
+  "slug": "word-dad"
  },
  {
   "roman": "mak",
@@ -557,7 +596,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 40,
   "guide": "mak",
-  "audio": null
+  "audio": null,
+  "slug": "word-mak"
  },
  {
   "roman": "gaar",
@@ -571,7 +611,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 41,
   "guide": "gār",
-  "audio": null
+  "audio": null,
+  "slug": "word-gaar"
  },
  {
   "roman": "sing",
@@ -585,7 +626,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 42,
   "guide": "sing",
-  "audio": null
+  "audio": null,
+  "slug": "word-sing"
  },
  {
   "roman": "chann",
@@ -599,7 +641,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 43,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-chann"
  },
  {
   "roman": "luk",
@@ -613,7 +656,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 44,
   "guide": "luk",
-  "audio": null
+  "audio": null,
+  "slug": "word-luk"
  },
  {
   "roman": "jat",
@@ -627,7 +671,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 45,
   "guide": "jat",
-  "audio": null
+  "audio": null,
+  "slug": "word-jat"
  },
  {
   "roman": "nikkaa",
@@ -641,7 +686,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 46,
   "guide": "nikkā",
-  "audio": null
+  "audio": null,
+  "slug": "word-nikkaa"
  },
  {
   "roman": "sukkaa",
@@ -655,7 +701,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 47,
   "guide": "sukkā",
-  "audio": null
+  "audio": null,
+  "slug": "word-sukkaa"
  },
  {
   "roman": "ghalat",
@@ -669,7 +716,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 48,
   "guide": "ghalat",
-  "audio": null
+  "audio": null,
+  "slug": "word-ghalat"
  },
  {
   "roman": "rakkaR",
@@ -683,7 +731,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 49,
   "guide": "rakkaṛ",
-  "audio": null
+  "audio": null,
+  "slug": "word-rakkar"
  },
  {
   "roman": "taaNaa",
@@ -697,7 +746,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 50,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-taanaa"
  },
  {
   "roman": "koṛā",
@@ -711,7 +761,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 51,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-kora-2"
  },
  {
   "roman": "vád",
@@ -725,7 +776,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 52,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-vad"
  },
  {
   "roman": "dhī",
@@ -739,7 +791,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 53,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-dhi"
  },
  {
   "roman": "kóṛā",
@@ -753,7 +806,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 54,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-kora-3"
  },
  {
   "roman": "yaa",
@@ -767,7 +821,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 55,
   "guide": "yā",
-  "audio": null
+  "audio": null,
+  "slug": "word-yaa"
  },
  {
   "roman": "zaat",
@@ -781,7 +836,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 56,
   "guide": "zāt",
-  "audio": null
+  "audio": null,
+  "slug": "word-zaat"
  },
  {
   "roman": "khat",
@@ -795,7 +851,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 57,
   "guide": "khat",
-  "audio": null
+  "audio": null,
+  "slug": "word-khat"
  },
  {
   "roman": "thaal",
@@ -809,7 +866,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 58,
   "guide": "thāl",
-  "audio": null
+  "audio": null,
+  "slug": "word-thaal"
  },
  {
   "roman": "haq",
@@ -823,7 +881,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 59,
   "guide": "haq",
-  "audio": null
+  "audio": null,
+  "slug": "word-haq"
  },
  {
   "roman": "vaarī",
@@ -837,7 +896,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 60,
   "guide": "vārī",
-  "audio": null
+  "audio": null,
+  "slug": "word-vaari"
  },
  {
   "roman": "foTgii",
@@ -851,7 +911,8 @@
   "url": "https://www.languageinindia.com/nov2011/hindkoakhtar.pdf",
   "id": 61,
   "guide": "foṭgī",
-  "audio": null
+  "audio": null,
+  "slug": "word-fotgii"
  },
  {
   "roman": "chipp",
@@ -865,7 +926,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 62,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-chipp"
  },
  {
   "roman": "bairā",
@@ -879,7 +941,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 63,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-baira"
  },
  {
   "roman": "kūṛā",
@@ -893,7 +956,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 64,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-kura"
  },
  {
   "roman": "lakhat",
@@ -907,7 +971,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 65,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-lakhat"
  },
  {
   "roman": "māṇ",
@@ -921,7 +986,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 66,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-man"
  },
  {
   "roman": "rāh",
@@ -935,7 +1001,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 67,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-rah"
  },
  {
   "roman": "kāṅg",
@@ -949,7 +1016,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "id": 68,
   "guide": "",
-  "audio": null
+  "audio": null,
+  "slug": "word-kang"
  },
  {
   "roman": "bā",
@@ -963,7 +1031,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "guide": "",
   "audio": null,
-  "id": 69
+  "id": 69,
+  "slug": "word-ba"
  },
  {
   "roman": "toke",
@@ -977,7 +1046,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "guide": "",
   "audio": null,
-  "id": 70
+  "id": 70,
+  "slug": "word-toke"
  },
  {
   "roman": "dõn",
@@ -991,7 +1061,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "guide": "",
   "audio": null,
-  "id": 71
+  "id": 71,
+  "slug": "word-don"
  },
  {
   "roman": "bẽn",
@@ -1005,7 +1076,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "guide": "",
   "audio": null,
-  "id": 72
+  "id": 72,
+  "slug": "word-ben"
  },
  {
   "roman": "khiḍā",
@@ -1019,7 +1091,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 73
+  "id": 73,
+  "slug": "word-khida"
  },
  {
   "roman": "khiṇḍā",
@@ -1033,7 +1106,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 74
+  "id": 74,
+  "slug": "word-khinda"
  },
  {
   "roman": "gaḍ",
@@ -1047,7 +1121,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "guide": "",
   "audio": null,
-  "id": 75
+  "id": 75,
+  "slug": "word-gad"
  },
  {
   "roman": "gaṇḍ",
@@ -1061,7 +1136,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "guide": "",
   "audio": null,
-  "id": 76
+  "id": 76,
+  "slug": "word-gand"
  },
  {
   "roman": "vatāī",
@@ -1075,7 +1151,8 @@
   "url": "https://en.wikipedia.org/wiki/Hindko",
   "guide": "",
   "audio": null,
-  "id": 77
+  "id": 77,
+  "slug": "word-vatai"
  },
  {
   "roman": "mel",
@@ -1089,7 +1166,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 78
+  "id": 78,
+  "slug": "word-mel-2"
  },
  {
   "roman": "mūl",
@@ -1103,7 +1181,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 79
+  "id": 79,
+  "slug": "word-mul-2"
  },
  {
   "roman": "mal",
@@ -1117,7 +1196,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 80
+  "id": 80,
+  "slug": "word-mal-2"
  },
  {
   "roman": "lū",
@@ -1131,7 +1211,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 81
+  "id": 81,
+  "slug": "word-lu"
  },
  {
   "roman": "lū̃",
@@ -1145,7 +1226,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 82
+  "id": 82,
+  "slug": "word-lu-2"
  },
  {
   "roman": "khāṇ",
@@ -1159,7 +1241,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 83
+  "id": 83,
+  "slug": "word-khan"
  },
  {
   "roman": "bimār",
@@ -1173,7 +1256,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 84
+  "id": 84,
+  "slug": "word-bimar"
  },
  {
   "roman": "sonā̃",
@@ -1187,7 +1271,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 85
+  "id": 85,
+  "slug": "word-sona"
  },
  {
   "roman": "mā̂l",
@@ -1201,7 +1286,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 86
+  "id": 86,
+  "slug": "word-mal-3"
  },
  {
   "roman": "bhā̂",
@@ -1215,7 +1301,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 87
+  "id": 87,
+  "slug": "word-bha"
  },
  {
   "roman": "guṭṭhī",
@@ -1229,7 +1316,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 88
+  "id": 88,
+  "slug": "word-gutthi"
  },
  {
   "roman": "nikhtā",
@@ -1243,7 +1331,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 89
+  "id": 89,
+  "slug": "word-nikhta"
  },
  {
   "roman": "roghun",
@@ -1257,7 +1346,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 90
+  "id": 90,
+  "slug": "word-roghun"
  },
  {
   "roman": "shikāru",
@@ -1271,7 +1361,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 91
+  "id": 91,
+  "slug": "word-shikaru"
  },
  {
   "roman": "kāṇā",
@@ -1285,7 +1376,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 92
+  "id": 92,
+  "slug": "word-kana"
  },
  {
   "roman": "bhaiṇ",
@@ -1299,7 +1391,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 93
+  "id": 93,
+  "slug": "word-bhain"
  },
  {
   "roman": "ḍiṅgā",
@@ -1313,7 +1406,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 94
+  "id": 94,
+  "slug": "word-dinga"
  },
  {
   "roman": "māḷī",
@@ -1327,7 +1421,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 95
+  "id": 95,
+  "slug": "word-mali"
  },
  {
   "roman": "kuṛ",
@@ -1341,7 +1436,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 96
+  "id": 96,
+  "slug": "word-kur"
  },
  {
   "roman": "dūr",
@@ -1355,7 +1451,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 97
+  "id": 97,
+  "slug": "word-dur"
  },
  {
   "roman": "zumerāt",
@@ -1369,7 +1466,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 98
+  "id": 98,
+  "slug": "word-zumerat"
  },
  {
   "roman": "dhāvuṇ",
@@ -1383,7 +1481,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 99
+  "id": 99,
+  "slug": "word-dhavun"
  },
  {
   "roman": "kattʰe",
@@ -1397,7 +1496,8 @@
   "url": "https://en.wikipedia.org/wiki/Awankari_dialect",
   "guide": "",
   "audio": null,
-  "id": 100
+  "id": 100,
+  "slug": "word-katt-e"
  },
  {
   "roman": "NaTedar",
@@ -1411,7 +1511,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "naṭedar",
   "audio": null,
-  "id": 101
+  "id": 101,
+  "slug": "word-natedar"
  },
  {
   "roman": "Garandar",
@@ -1425,7 +1526,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "garandar",
   "audio": null,
-  "id": 102
+  "id": 102,
+  "slug": "word-garandar"
  },
  {
   "roman": "TiaRdar",
@@ -1439,7 +1541,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "tiaṛdar",
   "audio": null,
-  "id": 103
+  "id": 103,
+  "slug": "word-tiardar"
  },
  {
   "roman": "Bozdaar",
@@ -1453,7 +1556,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "bozdār",
   "audio": null,
-  "id": 104
+  "id": 104,
+  "slug": "word-bozdaar"
  },
  {
   "roman": "nenda",
@@ -1467,7 +1571,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "nenda",
   "audio": null,
-  "id": 105
+  "id": 105,
+  "slug": "word-nenda"
  },
  {
   "roman": "korii",
@@ -1481,7 +1586,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "korī",
   "audio": null,
-  "id": 106
+  "id": 106,
+  "slug": "word-korii"
  },
  {
   "roman": "kokaraan",
@@ -1495,7 +1601,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "kokarān",
   "audio": null,
-  "id": 107
+  "id": 107,
+  "slug": "word-kokaraan"
  },
  {
   "roman": "barfoo",
@@ -1509,7 +1616,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "barfoo",
   "audio": null,
-  "id": 108
+  "id": 108,
+  "slug": "word-barfoo"
  },
  {
   "roman": "chikhii",
@@ -1523,7 +1631,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "chikhī",
   "audio": null,
-  "id": 109
+  "id": 109,
+  "slug": "word-chikhii"
  },
  {
   "roman": "Dam",
@@ -1537,7 +1646,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "dam",
   "audio": null,
-  "id": 110
+  "id": 110,
+  "slug": "word-dam"
  },
  {
   "roman": "Damkar",
@@ -1551,7 +1661,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "damkar",
   "audio": null,
-  "id": 111
+  "id": 111,
+  "slug": "word-damkar"
  },
  {
   "roman": "ShaRapkar",
@@ -1565,7 +1676,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "shaṛapkar",
   "audio": null,
-  "id": 112
+  "id": 112,
+  "slug": "word-sharapkar"
  },
  {
   "roman": "GaRRapkar",
@@ -1579,7 +1691,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "gaṛṛapkar",
   "audio": null,
-  "id": 113
+  "id": 113,
+  "slug": "word-garrapkar"
  },
  {
   "roman": "patkar",
@@ -1593,7 +1706,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "patkar",
   "audio": null,
-  "id": 114
+  "id": 114,
+  "slug": "word-patkar"
  },
  {
   "roman": "GaRRalkar",
@@ -1607,7 +1721,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "gaṛṛalkar",
   "audio": null,
-  "id": 115
+  "id": 115,
+  "slug": "word-garralkar"
  },
  {
   "roman": "KhaRalkar",
@@ -1621,7 +1736,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "khaṛalkar",
   "audio": null,
-  "id": 116
+  "id": 116,
+  "slug": "word-kharalkar"
  },
  {
   "roman": "Thalkar",
@@ -1635,7 +1751,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "thalkar",
   "audio": null,
-  "id": 117
+  "id": 117,
+  "slug": "word-thalkar"
  },
  {
   "roman": "PaTrii",
@@ -1649,7 +1766,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "paṭrī",
   "audio": null,
-  "id": 118
+  "id": 118,
+  "slug": "word-patrii"
  },
  {
   "roman": "PaTraa",
@@ -1663,7 +1781,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "paṭrā",
   "audio": null,
-  "id": 119
+  "id": 119,
+  "slug": "word-patraa"
  },
  {
   "roman": "SuTeR",
@@ -1677,7 +1796,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "suṭeṛ",
   "audio": null,
-  "id": 120
+  "id": 120,
+  "slug": "word-suter"
  },
  {
   "roman": "SuTrii",
@@ -1691,7 +1811,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "suṭrī",
   "audio": null,
-  "id": 121
+  "id": 121,
+  "slug": "word-sutrii"
  },
  {
   "roman": "SuTraa",
@@ -1705,7 +1826,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "suṭrā",
   "audio": null,
-  "id": 122
+  "id": 122,
+  "slug": "word-sutraa"
  },
  {
   "roman": "LaRii",
@@ -1719,7 +1841,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "laṛī",
   "audio": null,
-  "id": 123
+  "id": 123,
+  "slug": "word-larii"
  },
  {
   "roman": "kara",
@@ -1733,7 +1856,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "kara",
   "audio": null,
-  "id": 124
+  "id": 124,
+  "slug": "word-kara"
  },
  {
   "roman": "Garan",
@@ -1747,7 +1871,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "garan",
   "audio": null,
-  "id": 125
+  "id": 125,
+  "slug": "word-garan"
  },
  {
   "roman": "Chajaa",
@@ -1761,7 +1886,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "chajā",
   "audio": null,
-  "id": 126
+  "id": 126,
+  "slug": "word-chajaa"
  },
  {
   "roman": "Dalaa",
@@ -1775,7 +1901,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "dalā",
   "audio": null,
-  "id": 127
+  "id": 127,
+  "slug": "word-dalaa"
  },
  {
   "roman": "Balaa",
@@ -1789,7 +1916,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "balā",
   "audio": null,
-  "id": 128
+  "id": 128,
+  "slug": "word-balaa"
  },
  {
   "roman": "KaRaa",
@@ -1803,7 +1931,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "kaṛā",
   "audio": null,
-  "id": 129
+  "id": 129,
+  "slug": "word-karaa"
  },
  {
   "roman": "PonRaa",
@@ -1817,7 +1946,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "ponṛā",
   "audio": null,
-  "id": 130
+  "id": 130,
+  "slug": "word-ponraa"
  },
  {
   "roman": "LenRii",
@@ -1831,7 +1961,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "lenṛī",
   "audio": null,
-  "id": 131
+  "id": 131,
+  "slug": "word-lenrii"
  },
  {
   "roman": "GaRRangii",
@@ -1845,7 +1976,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "gaṛṛangī",
   "audio": null,
-  "id": 132
+  "id": 132,
+  "slug": "word-garrangii"
  },
  {
   "roman": "GaRRangaa",
@@ -1859,7 +1991,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "gaṛṛangā",
   "audio": null,
-  "id": 133
+  "id": 133,
+  "slug": "word-garrangaa"
  },
  {
   "roman": "bar",
@@ -1873,7 +2006,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "bar",
   "audio": null,
-  "id": 134
+  "id": 134,
+  "slug": "word-bar"
  },
  {
   "roman": "ratein",
@@ -1887,7 +2021,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "ratein",
   "audio": null,
-  "id": 135
+  "id": 135,
+  "slug": "word-ratein"
  },
  {
   "roman": "aj kal",
@@ -1901,7 +2036,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "aj kal",
   "audio": null,
-  "id": 136
+  "id": 136,
+  "slug": "word-aj-kal"
  },
  {
   "roman": "changa",
@@ -1915,7 +2051,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "changa",
   "audio": null,
-  "id": 137
+  "id": 137,
+  "slug": "word-changa"
  },
  {
   "roman": "tiar",
@@ -1929,7 +2066,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "tiar",
   "audio": null,
-  "id": 138
+  "id": 138,
+  "slug": "word-tiar"
  },
  {
   "roman": "dy",
@@ -1943,7 +2081,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "dy",
   "audio": null,
-  "id": 139
+  "id": 139,
+  "slug": "word-dy"
  },
  {
   "roman": "dekhya",
@@ -1957,7 +2096,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "dekhya",
   "audio": null,
-  "id": 140
+  "id": 140,
+  "slug": "word-dekhya"
  },
  {
   "roman": "mileya",
@@ -1971,7 +2111,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "mileya",
   "audio": null,
-  "id": 141
+  "id": 141,
+  "slug": "word-mileya"
  },
  {
   "roman": "sunReya",
@@ -1985,7 +2126,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "sunṛeya",
   "audio": null,
-  "id": 142
+  "id": 142,
+  "slug": "word-sunreya"
  },
  {
   "roman": "mein",
@@ -1999,7 +2141,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "mein",
   "audio": null,
-  "id": 143
+  "id": 143,
+  "slug": "word-mein"
  },
  {
   "roman": "moko",
@@ -2013,7 +2156,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "moko",
   "audio": null,
-  "id": 144
+  "id": 144,
+  "slug": "word-moko"
  },
  {
   "roman": "maRa",
@@ -2027,7 +2171,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "maṛa",
   "audio": null,
-  "id": 145
+  "id": 145,
+  "slug": "word-mara"
  },
  {
   "roman": "maRii",
@@ -2041,7 +2186,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "maṛī",
   "audio": null,
-  "id": 146
+  "id": 146,
+  "slug": "word-marii"
  },
  {
   "roman": "oh",
@@ -2055,7 +2201,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "oh",
   "audio": null,
-  "id": 147
+  "id": 147,
+  "slug": "word-oh"
  },
  {
   "roman": "us",
@@ -2069,7 +2216,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "us",
   "audio": null,
-  "id": 148
+  "id": 148,
+  "slug": "word-us"
  },
  {
   "roman": "ak",
@@ -2083,7 +2231,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "ak",
   "audio": null,
-  "id": 149
+  "id": 149,
+  "slug": "word-ak"
  },
  {
   "roman": "kutha",
@@ -2097,7 +2246,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "kutha",
   "audio": null,
-  "id": 150
+  "id": 150,
+  "slug": "word-kutha"
  },
  {
   "roman": "nii",
@@ -2111,7 +2261,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "nī",
   "audio": null,
-  "id": 151
+  "id": 151,
+  "slug": "word-nii"
  },
  {
   "roman": "ko",
@@ -2125,7 +2276,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "ko",
   "audio": null,
-  "id": 152
+  "id": 152,
+  "slug": "word-ko"
  },
  {
   "roman": "da",
@@ -2139,7 +2291,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "da",
   "audio": null,
-  "id": 153
+  "id": 153,
+  "slug": "word-da"
  },
  {
   "roman": "bich",
@@ -2153,7 +2306,8 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "bich",
   "audio": null,
-  "id": 154
+  "id": 154,
+  "slug": "word-bich"
  },
  {
   "roman": "utaa",
@@ -2167,6 +2321,7 @@
   "url": "https://journals.au.edu.pk/ojserevna/index.php/erevna/article/download/40/31/64",
   "guide": "utā",
   "audio": null,
-  "id": 155
+  "id": 155,
+  "slug": "word-utaa"
  }
 ]

@@ -32,3 +32,6 @@ Speaker buttons play data/*.json `audio` files if present, otherwise an approxim
 
 ## Word Trainer and everyday sentences
 trainer.html: flashcards and a word quiz built from data/dictionary.json (progress is saved in the browser). data/sentences.json items with group "Everyday" appear in the "Everyday sentences" section of more.html. Neelum Hindko entries come from Mir, Rashid & Khan (2017).
+
+## Word pages
+word-*.html (one per dictionary word) and words.html (the list) are generated from data/dictionary.json. Each page carries only that entry's sourced data, related words and links. Add new words to the JSON first, then regenerate the pages; do not create pages without real content.
