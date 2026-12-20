@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<<<<<<< HEAD
   <url><loc>https://hindkovirsa.online/about.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://hindkovirsa.online/alphabet.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://hindkovirsa.online/article-hindko-alphabet.html</loc><lastmod>2026-12-20</lastmod></url>
@@ -209,4 +210,48 @@
   <url><loc>https://hindkovirsa.online/word-zaat.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://hindkovirsa.online/word-zumerat.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://hindkovirsa.online/words.html</loc><lastmod>2026-12-20</lastmod></url>
+=======
+  <url><loc>https://hindkovirsa.online/</loc></url>
+  <url><loc>https://hindkovirsa.online/about.html</loc></url>
+  <url><loc>https://hindkovirsa.online/alphabet.html</loc></url>
+  <url><loc>https://hindkovirsa.online/audio.html</loc></url>
+  <url><loc>https://hindkovirsa.online/contact.html</loc></url>
+  <url><loc>https://hindkovirsa.online/dialects.html</loc></url>
+  <url><loc>https://hindkovirsa.online/dictionary.html</loc></url>
+  <url><loc>https://hindkovirsa.online/geography.html</loc></url>
+  <url><loc>https://hindkovirsa.online/history.html</loc></url>
+  <url><loc>https://hindkovirsa.online/learn.html</loc></url>
+  <url><loc>https://hindkovirsa.online/library.html</loc></url>
+  <url><loc>https://hindkovirsa.online/more.html</loc></url>
+  <url><loc>https://hindkovirsa.online/origins.html</loc></url>
+  <url><loc>https://hindkovirsa.online/quiz.html</loc></url>
+  <url><loc>https://hindkovirsa.online/timeline.html</loc></url>
+  <url><loc>https://hindkovirsa.online/trainer.html</loc></url>
+  <url><loc>https://hindkovirsa.online/tribes.html</loc></url>
+  <url><loc>https://hindkovirsa.online/vocabulary.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-01-nouns.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-02-pronouns.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-03-verbs.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-04-adjectives.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-05-adverbs.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-06-prepositions-and-postpositions.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-07-conjunctions.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-08-interjections.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-09-articles-and-determiners.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-10-singular-and-plural.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-11-masculine-and-feminine.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-12-tenses.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-13-subject-verb-and-object.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-14-sentence-structure.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-15-sentence-formation.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-16-positive-negative-and-interrogative-sentences.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-17-active-and-passive-voice.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-18-direct-and-indirect-speech.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-19-punctuation.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-20-clauses-and-phrases.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-21-question-formation.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-22-word-formation.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-23-parts-of-speech.html</loc></url>
+  <url><loc>https://hindkovirsa.online/lesson-24-basic-to-advanced-grammar-rules.html</loc></url>
+>>>>>>> e4a4db41bb3579becd4c79da8fcc709be8479da4
 </urlset>
